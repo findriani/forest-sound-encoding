@@ -1,0 +1,121 @@
+setting,mb_per_hour,model,scenario,group,verdict
+sr32k,112.6,clap,A,animal,Acceptable
+sr32k,112.6,clap,A,environment,Acceptable
+sr32k,112.6,clap,A,human,Acceptable
+sr32k,112.6,clap,B,animal,Acceptable
+sr32k,112.6,clap,B,environment,Acceptable
+sr32k,112.6,clap,B,human,Acceptable
+sr32k,112.6,cnn,A,animal,Too much loss
+sr32k,112.6,cnn,A,environment,Too much loss
+sr32k,112.6,cnn,A,human,Too much loss
+sr32k,112.6,cnn,B,animal,Not established
+sr32k,112.6,cnn,B,environment,Not established
+sr32k,112.6,cnn,B,human,Not established
+sr16k,65.1,clap,A,animal,Not established
+sr16k,65.1,clap,A,environment,Not established
+sr16k,65.1,clap,A,human,Not established
+sr16k,65.1,clap,B,animal,Not established
+sr16k,65.1,clap,B,environment,Not established
+sr16k,65.1,clap,B,human,Not established
+sr16k,65.1,cnn,A,animal,Too much loss
+sr16k,65.1,cnn,A,environment,Too much loss
+sr16k,65.1,cnn,A,human,Too much loss
+sr16k,65.1,cnn,B,animal,Not established
+sr16k,65.1,cnn,B,environment,Not established
+sr16k,65.1,cnn,B,human,Not established
+sr8k,37.9,clap,A,animal,Not established
+sr8k,37.9,clap,A,environment,Too much loss
+sr8k,37.9,clap,A,human,Not established
+sr8k,37.9,clap,B,animal,Not established
+sr8k,37.9,clap,B,environment,Not established
+sr8k,37.9,clap,B,human,Not established
+sr8k,37.9,cnn,A,animal,Too much loss
+sr8k,37.9,cnn,A,environment,Too much loss
+sr8k,37.9,cnn,A,human,Too much loss
+sr8k,37.9,cnn,B,animal,Not established
+sr8k,37.9,cnn,B,environment,Not established
+sr8k,37.9,cnn,B,human,Not established
+pcm8,158.8,clap,A,animal,Not established
+pcm8,158.8,clap,A,environment,Too much loss
+pcm8,158.8,clap,A,human,Not established
+pcm8,158.8,clap,B,animal,Not established
+pcm8,158.8,clap,B,environment,Not established
+pcm8,158.8,clap,B,human,Not established
+pcm8,158.8,cnn,A,animal,Too much loss
+pcm8,158.8,cnn,A,environment,Too much loss
+pcm8,158.8,cnn,A,human,Too much loss
+pcm8,158.8,cnn,B,animal,Not established
+pcm8,158.8,cnn,B,environment,Not established
+pcm8,158.8,cnn,B,human,Not established
+mp3_128,58.4,clap,A,animal,Not established
+mp3_128,58.4,clap,A,environment,Not established
+mp3_128,58.4,clap,A,human,Acceptable
+mp3_128,58.4,clap,B,animal,Not established
+mp3_128,58.4,clap,B,environment,Not established
+mp3_128,58.4,clap,B,human,Acceptable
+mp3_128,58.4,cnn,A,animal,Too much loss
+mp3_128,58.4,cnn,A,environment,Too much loss
+mp3_128,58.4,cnn,A,human,Too much loss
+mp3_128,58.4,cnn,B,animal,Not established
+mp3_128,58.4,cnn,B,environment,Not established
+mp3_128,58.4,cnn,B,human,Not established
+mp3_64,29.2,clap,A,animal,Not established
+mp3_64,29.2,clap,A,environment,Not established
+mp3_64,29.2,clap,A,human,Not established
+mp3_64,29.2,clap,B,animal,Not established
+mp3_64,29.2,clap,B,environment,Not established
+mp3_64,29.2,clap,B,human,Acceptable
+mp3_64,29.2,cnn,A,animal,Too much loss
+mp3_64,29.2,cnn,A,environment,Too much loss
+mp3_64,29.2,cnn,A,human,Too much loss
+mp3_64,29.2,cnn,B,animal,Not established
+mp3_64,29.2,cnn,B,environment,Not established
+mp3_64,29.2,cnn,B,human,Not established
+mp3_32,14.7,clap,A,animal,Not established
+mp3_32,14.7,clap,A,environment,Not established
+mp3_32,14.7,clap,A,human,Not established
+mp3_32,14.7,clap,B,animal,Not established
+mp3_32,14.7,clap,B,environment,Not established
+mp3_32,14.7,clap,B,human,Not established
+mp3_32,14.7,cnn,A,animal,Too much loss
+mp3_32,14.7,cnn,A,environment,Too much loss
+mp3_32,14.7,cnn,A,human,Too much loss
+mp3_32,14.7,cnn,B,animal,Not established
+mp3_32,14.7,cnn,B,environment,Not established
+mp3_32,14.7,cnn,B,human,Not established
+opus_128,58.4,clap,A,animal,Acceptable
+opus_128,58.4,clap,A,environment,Acceptable
+opus_128,58.4,clap,A,human,Acceptable
+opus_128,58.4,clap,B,animal,Acceptable
+opus_128,58.4,clap,B,environment,Not established
+opus_128,58.4,clap,B,human,Acceptable
+opus_128,58.4,cnn,A,animal,Too much loss
+opus_128,58.4,cnn,A,environment,Too much loss
+opus_128,58.4,cnn,A,human,Too much loss
+opus_128,58.4,cnn,B,animal,Not established
+opus_128,58.4,cnn,B,environment,Not established
+opus_128,58.4,cnn,B,human,Not established
+opus_64,29.3,clap,A,animal,Not established
+opus_64,29.3,clap,A,environment,Acceptable
+opus_64,29.3,clap,A,human,Acceptable
+opus_64,29.3,clap,B,animal,Not established
+opus_64,29.3,clap,B,environment,Acceptable
+opus_64,29.3,clap,B,human,Acceptable
+opus_64,29.3,cnn,A,animal,Too much loss
+opus_64,29.3,cnn,A,environment,Too much loss
+opus_64,29.3,cnn,A,human,Too much loss
+opus_64,29.3,cnn,B,animal,Not established
+opus_64,29.3,cnn,B,environment,Not established
+opus_64,29.3,cnn,B,human,Not established
+opus_32,14.9,clap,A,animal,Not established
+opus_32,14.9,clap,A,environment,Not established
+opus_32,14.9,clap,A,human,Not established
+opus_32,14.9,clap,B,animal,Not established
+opus_32,14.9,clap,B,environment,Not established
+opus_32,14.9,clap,B,human,Not established
+opus_32,14.9,cnn,A,animal,Too much loss
+opus_32,14.9,cnn,A,environment,Too much loss
+opus_32,14.9,cnn,A,human,Too much loss
+opus_32,14.9,cnn,B,animal,Not established
+opus_32,14.9,cnn,B,environment,Not established
+opus_32,14.9,cnn,B,human,Not established

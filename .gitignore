@@ -1,0 +1,13 @@
+# Made by reproduce.py
+reproduced/
+extras/
+results/05_predictions/*.csv
+
+# Source audio, see data/README.md
+data/*.zip
+data/ESC-50/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

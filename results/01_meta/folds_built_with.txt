@@ -1,0 +1,3 @@
+2026-11-01T14:32:02
+scikit-learn 1.8.0, numpy 2.4.4, pandas 3.0.2
+StratifiedGroupKFold assignments depend on the scikit-learn version: 1.7.2 gives very different, unbalanced folds.

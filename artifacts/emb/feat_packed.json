@@ -1,0 +1,5 @@
+{
+ "time": "2026-11-01T03:54:09",
+ "chunks": 100,
+ "qc": "FAIL, accepted: 43 Opus clip-versions failed the alignment rule; follow-up in 02_audio/qc_shifted_followup.csv: 13 are low-frequency phase only (76-79% of energy below 20 Hz, lag 0 to -2 after a 50 Hz high-pass), 28 are sub-frame waveform lags of 3-42 samples with aligned spectrograms, 2 have envelope estimates of +-1 frame but waveform lags of 3 and 10 samples. No genuine delay."
+}

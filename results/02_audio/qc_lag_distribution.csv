@@ -1,0 +1,102 @@
+version,kind,lag,clip_versions
+lp12k,aligned,0,2024
+mp3_128,aligned,0,2303
+mp3_32,aligned,0,2302
+mp3_32,"other lag, periodic sound",1980,1
+mp3_64,aligned,0,2303
+opus_128,1-2 samples,-2,10
+opus_128,1-2 samples,-1,56
+opus_128,aligned,0,2213
+opus_128,"other lag, periodic sound",-120,1
+opus_128,"other lag, periodic sound",-93,1
+opus_128,"other lag, periodic sound",-91,1
+opus_128,"other lag, periodic sound",-90,1
+opus_128,"other lag, periodic sound",-84,1
+opus_128,"other lag, periodic sound",-74,1
+opus_128,"other lag, periodic sound",-57,1
+opus_128,"other lag, periodic sound",-56,1
+opus_128,"other lag, periodic sound",-55,1
+opus_128,"other lag, periodic sound",-29,1
+opus_128,"other lag, periodic sound",-25,1
+opus_128,"other lag, periodic sound",-15,1
+opus_128,"other lag, periodic sound",-11,1
+opus_128,"other lag, periodic sound",-9,1
+opus_128,"other lag, periodic sound",-4,4
+opus_128,"other lag, periodic sound",-3,2
+opus_128,shifted,-173,1
+opus_128,shifted,-151,1
+opus_128,shifted,-133,1
+opus_128,shifted,-126,1
+opus_32,1-2 samples,-2,833
+opus_32,1-2 samples,-1,603
+opus_32,aligned,0,706
+opus_32,"other lag, periodic sound",-93,1
+opus_32,"other lag, periodic sound",-92,1
+opus_32,"other lag, periodic sound",-91,1
+opus_32,"other lag, periodic sound",-86,1
+opus_32,"other lag, periodic sound",-75,1
+opus_32,"other lag, periodic sound",-59,1
+opus_32,"other lag, periodic sound",-58,2
+opus_32,"other lag, periodic sound",-57,1
+opus_32,"other lag, periodic sound",-31,1
+opus_32,"other lag, periodic sound",-26,1
+opus_32,"other lag, periodic sound",-18,1
+opus_32,"other lag, periodic sound",-17,1
+opus_32,"other lag, periodic sound",-16,2
+opus_32,"other lag, periodic sound",-11,2
+opus_32,"other lag, periodic sound",-9,2
+opus_32,"other lag, periodic sound",-7,1
+opus_32,"other lag, periodic sound",-6,5
+opus_32,"other lag, periodic sound",-5,6
+opus_32,"other lag, periodic sound",-4,17
+opus_32,"other lag, periodic sound",-3,77
+opus_32,"other lag, periodic sound",31,1
+opus_32,shifted,-174,1
+opus_32,shifted,-152,1
+opus_32,shifted,-135,1
+opus_32,shifted,-127,1
+opus_32,shifted,-122,1
+opus_32,shifted,-18,1
+opus_32,shifted,-15,1
+opus_32,shifted,-10,1
+opus_32,shifted,-7,1
+opus_32,shifted,-6,1
+opus_32,shifted,3,12
+opus_32,shifted,4,2
+opus_32,shifted,7,1
+opus_32,shifted,10,1
+opus_32,shifted,13,2
+opus_32,shifted,16,4
+opus_32,shifted,19,1
+opus_32,shifted,39,1
+opus_32,shifted,42,1
+opus_64,1-2 samples,-2,10
+opus_64,1-2 samples,-1,64
+opus_64,aligned,0,2203
+opus_64,"other lag, periodic sound",-120,1
+opus_64,"other lag, periodic sound",-94,1
+opus_64,"other lag, periodic sound",-91,1
+opus_64,"other lag, periodic sound",-90,1
+opus_64,"other lag, periodic sound",-84,1
+opus_64,"other lag, periodic sound",-74,1
+opus_64,"other lag, periodic sound",-57,1
+opus_64,"other lag, periodic sound",-56,1
+opus_64,"other lag, periodic sound",-55,2
+opus_64,"other lag, periodic sound",-29,1
+opus_64,"other lag, periodic sound",-25,1
+opus_64,"other lag, periodic sound",-13,1
+opus_64,"other lag, periodic sound",-11,1
+opus_64,"other lag, periodic sound",-9,1
+opus_64,"other lag, periodic sound",-4,3
+opus_64,"other lag, periodic sound",-3,4
+opus_64,shifted,-173,1
+opus_64,shifted,-151,1
+opus_64,shifted,-133,1
+opus_64,shifted,-126,1
+pcm8,aligned,0,2303
+pcm8_bestgain,aligned,0,1860
+ref,aligned,0,2467
+sr16k,aligned,0,2302
+sr16k,"other lag, periodic sound",-458,1
+sr32k,aligned,0,2303
+sr8k,aligned,0,2303

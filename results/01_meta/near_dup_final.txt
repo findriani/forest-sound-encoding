@@ -1,0 +1,32 @@
+Near-duplicate evidence, 2026-11-01T14:31:39
+pairs: 100; heard: 17 (7 judged copy, 10 different); not heard: 83
+shared audio: overlap correlation >= 0.9; screening threshold (highest overlap correlation among pairs heard as different): 0.129
+shared audio: 7
+suspected same session (listening): 3
+flagged by waveform screen: 11
+different (listening): 10
+no waveform match detected (not heard): 69
+kept for precautionary grouping or exclusion: 21 (FSC22-FSC22 17, FSC22-ESC-50 4); not a count of confirmed copies
+
+rank  cosine  overlap  heard      evidence                            pair
+   1  1.0000  1.000    copy       shared audio                        Squirrel fsc22:27_12757 (https-::learn.zoom.us:j:64265046038?pwd=) | fsc22:27_12758 (570988__trp__180524-squirrel-chewing-scr)
+   2  0.9847  0.013    copy       suspected same session (listening)  Thunderstorm fsc22:3_10362 (564987_1.wav) | fsc22:3_10365 (564994.wav)
+   4  0.9805  1.000    copy       shared audio                        WingFlaping fsc22:24_12416 (164913__cosmicembers__birds-wings-48hz.w) | fsc22:24_12420 (160758__cosmicembers__bird-wings.wav)
+   9  0.9755  0.974    copy       shared audio                        Chop fsc22:16_11606 (452560__kyles__axe-chops-through-thin-wo) | fsc22:16_11625 (452561__kyles__axe-chops-through-thin-wo)
+  11  0.9740  0.037    copy       suspected same session (listening)  Insect fsc22:21_12124 (268955__harryscary__cicada-insects-8-25-) | fsc22:21_12125 (268956__harryscary__cicada-insects-8-25-)
+  17  0.9696  0.532    -          flagged by waveform screen          TreeFalling fsc22:7_10752 (tree-felli_07054076.wav) | fsc22:7_10756 (tree-felli_07058031.wav)
+  21  0.9675  0.961    -          shared audio                        BirdChirping fsc22:23_12320 (8.wav) | fsc22:23_12360 (27418__ermine__061216-17-00-rampisham-ro)
+  24  0.9669  0.506    -          flagged by waveform screen          TreeFalling fsc22:7_10756 (tree-felli_07058031.wav) | fsc22:7_10761 (wooden-cra_07022334.wav)
+  27  0.9655  0.465    -          flagged by waveform screen          TreeFalling fsc22:7_10752 (tree-felli_07054076.wav) | fsc22:7_10761 (wooden-cra_07022334.wav)
+  34  0.9628  0.030    copy       suspected same session (listening)  Silence fsc22:6_10629 (79588__(2)_stormpetrel__westland-petrels) | fsc22:6_10630 (179588__(3)_stormpetrel__westland-petrel)
+  35  0.9622  1.000    -          shared audio                        Lion fsc22:25_12507 (223978__roman-cgr__lion-lament-2.wav) | fsc22:25_12575 (439280_1__schots__angry-tiger.wav)
+  40  0.9599  0.356    -          flagged by waveform screen          Firework fsc22:14_11411 (455459__milankovanda__fireworks-in-backg) | fsc22:14_11452 (613672__unfa__outdoor-clean-explosions-f)
+  42  0.9591  0.381    -          flagged by waveform screen          Gunshot fsc22:15_11550 (399065__fastson__tikka-m65-2.wav) | fsc22:15_11551 (399066__fastson__tikka-m65-1.wav)
+  56  0.9551  0.278    -          flagged by waveform screen          Firework fsc22:14_11452 (613672__unfa__outdoor-clean-explosions-f) | esc50:3-119120-A-48 (119120)
+  59  0.9535  0.244    -          flagged by waveform screen          Firework fsc22:14_11411 (455459__milankovanda__fireworks-in-backg) | fsc22:14_11421 (456313__cupido-1__firework-distant-in-te)
+  65  0.9531  0.151    -          flagged by waveform screen          Fire fsc22:1_10135 (104956_E.wav) | esc50:3-145774-A-12 (145774)
+  71  0.9522  1.000    -          shared audio                        Wind fsc22:5_10549 (33196_2.wav) | fsc22:5_10561 (33195_3.wav)
+  75  0.9519  0.239    -          flagged by waveform screen          Firework fsc22:14_11452 (613672__unfa__outdoor-clean-explosions-f) | esc50:4-119647-D-48 (119647)
+  76  0.9516  1.000    copy       shared audio                        TreeFalling fsc22:7_10758 (tree-felli_07058029.wav) | fsc22:7_10774 (felli_07058029.wav)
+  83  0.9501  0.201    -          flagged by waveform screen          Firework fsc22:14_11453 (21416__heigh-hoo__riverside.wav) | esc50:3-119120-E-48 (119120)
+  86  0.9499  0.373    -          flagged by waveform screen          Thunderstorm fsc22:3_10301 (23779.wav) | fsc22:3_10302 (24003.wav)

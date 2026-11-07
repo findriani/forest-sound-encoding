@@ -1,0 +1,10 @@
+CLAP check, 2026-11-01T09:40:24, device cpu (stand-in model, test only)
+[PASS] shape, finite, unit length: shape (4, 512), norms 1.000000 to 1.000000
+[PASS] same input twice gives the same embedding: lowest cosine 1.00000000
+[PASS] alone or in a batch gives the same embedding: lowest cosine 1.00000000
+[PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 2.75e-03
+[INFO] package's int16 path on the same input: cosine to the clipped copy 1.000000, to the float path 0.997254
+[INFO] loudest decoded clip fsc22:16_11637 mp3_32: peak 1.536, 777 samples over full scale; the int16 path would move its embedding to cosine 0.993112
+[INFO] reference clips within full scale: float vs int16 path cosine 1.000000 at the lowest
+
+OVERALL: PASS

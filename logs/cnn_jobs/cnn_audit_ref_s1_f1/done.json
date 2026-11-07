@@ -1,0 +1,19 @@
+{
+ "job_id": "cnn_audit_ref_s1_f1",
+ "best_epoch": 38,
+ "best_val_macro_f1": 0.7626847148619598,
+ "epochs_run": 60,
+ "epochs_planned": 60,
+ "n_train": 1292,
+ "n_val": 327,
+ "n_test": 405,
+ "test_versions": [
+  "ref",
+  "lp12k"
+ ],
+ "test_ref_accuracy": 0.7604938271604939,
+ "seconds": 194.37316584587097,
+ "finished": "2026-11-01T07:37:01",
+ "device": "cuda",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}

@@ -1,0 +1,15 @@
+Stage 0 test, 2026-11-01 09:52, 1246 s
+[PASS] preprocess stopped and resumed: 1 chunk(s) done when stopped, 6/6 after resuming; 355 s
+[PASS] redone chunk is identical: main_020: arrays True, measures True
+[PASS] quality-check report: see results/02_audio/qc_report.txt
+[PASS] failed quality check stops packing: one clip's energy above the cutoff set to -20 dB: exit code 2, report FAIL True; restored: PASS True
+[PASS] CLAP check (stand-in model): [PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 2.75e-03
+[PASS] near-duplicate list includes the TreeFalling file-name pair: 54 pairs, by reason {'CLAP similarity': 54}
+[PASS] job list: 87 jobs: {'cnn_cv': 75, 'cnn_final': 11, 'clap': 1}
+[PASS] CNN stopped after epoch 1 and restarted: exit code 1, 29 s; exit code 0, epochs logged [1, 2, 3], 60 s; exit code 0, 71 s; 13 versions; largest difference 0.00e+00
+[PASS] supervisor: 5/5 jobs done in 264 s
+[PASS] worker killed mid-job: cnn_main_ref_s1_f0: claim released, 1 failure recorded, resumed from its checkpoint True, epochs logged [1, 2]
+[PASS] collect: 936 FSC22 prediction rows; probabilities equal the job's float64 softmax to 12 significant digits True
+[PASS] bootstrap self-test: PASS: 3 settings x 10000 draws over 1290 recordings in 6 s
+[PASS] incomplete coverage stops Stage 4: exit codes [1, 1]; 111 of 111 planned comparisons incomplete in the test subset
+[PASS] Stage 4 analysis: exit codes [0, 0, 0, 0]; missing: []

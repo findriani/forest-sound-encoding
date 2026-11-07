@@ -1,0 +1,12 @@
+CLAP check, 2026-11-01T03:44:28, device cuda
+laion_clap 1.1.7, transformers 4.30.2, torch 2.5.1+cu121; checkpoint /workspace/suarahutan/cache/630k-audioset-best.pt (1864 MB, sha256 8053c9775516af2f4902e1e8281e356cc1bf7a85e8b761908170767b77c3f037)
+[PASS] shape, finite, unit length: shape (24, 512), norms 1.000000 to 1.000000
+[PASS] same input twice gives the same embedding: lowest cosine 1.00000000
+[PASS] alone or in a batch gives the same embedding: lowest cosine 1.00000000
+[PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 6.93e-03
+[INFO] package's int16 path on the same input: cosine to the clipped copy 1.000000, to the float path 0.993064
+[INFO] loudest decoded clip fsc22:15_11541 mp3_32: peak 2.241, 7622 samples over full scale; the int16 path would move its embedding to cosine 0.957702
+[INFO] reference clips within full scale: float vs int16 path cosine 0.892208 at the lowest
+[INFO] zero-shot sanity check: 20 of 24 reference clips named correctly among 24 classes (chance: 1.0)
+
+OVERALL: PASS

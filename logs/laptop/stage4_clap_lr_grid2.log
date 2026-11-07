@@ -1,0 +1,112 @@
+[Parallel(n_jobs=8)]: Using backend LokyBackend with 8 concurrent workers.
+[Parallel(n_jobs=8)]: Done   2 tasks      | elapsed:   49.8s
+[Parallel(n_jobs=8)]: Done  52 out of  55 | elapsed:  4.4min remaining:   15.3s
+[Parallel(n_jobs=8)]: Done  55 out of  55 | elapsed:  4.5min finished
+[Parallel(n_jobs=8)]: Using backend LokyBackend with 8 concurrent workers.
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+[Parallel(n_jobs=8)]: Done   2 tasks      | elapsed:  2.8min
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+<python>\site-packages\sklearn\model_selection\_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+[Parallel(n_jobs=8)]: Done  10 out of  20 | elapsed:  5.7min remaining:  5.7min
+[Parallel(n_jobs=8)]: Done  15 out of  20 | elapsed:  5.8min remaining:  1.9min
+[Parallel(n_jobs=8)]: Done  20 out of  20 | elapsed:  7.6min finished
+split_type  splits  macro_f1_mean  macro_f1_min  macro_f1_max  accuracy_mean  gap_random_minus_grouped
+   grouped      10       0.844161      0.837675      0.848838       0.852366                  0.069146
+    random      10       0.913307      0.908014      0.917746       0.913978                  0.069146

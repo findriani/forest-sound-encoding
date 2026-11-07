@@ -1,0 +1,43 @@
+model,scenario,setting,combined_verdict
+clap,A,mp3_128,Acceptance not established for all groups
+clap,A,mp3_32,Acceptance not established for all groups
+clap,A,mp3_64,Acceptance not established for all groups
+clap,A,opus_128,Acceptable for all three groups
+clap,A,opus_32,Acceptance not established for all groups
+clap,A,opus_64,Acceptance not established for all groups
+clap,A,pcm8,Too much loss in at least one group
+clap,A,pcm8_bestgain,Acceptance not established for all groups
+clap,A,sr16k,Acceptance not established for all groups
+clap,A,sr32k,Acceptable for all three groups
+clap,A,sr8k,Too much loss in at least one group
+clap,B,mp3_128,Acceptance not established for all groups
+clap,B,mp3_32,Acceptance not established for all groups
+clap,B,mp3_64,Acceptance not established for all groups
+clap,B,opus_128,Acceptance not established for all groups
+clap,B,opus_32,Acceptance not established for all groups
+clap,B,opus_64,Acceptance not established for all groups
+clap,B,pcm8,Acceptance not established for all groups
+clap,B,sr16k,Acceptance not established for all groups
+clap,B,sr32k,Acceptable for all three groups
+clap,B,sr8k,Acceptance not established for all groups
+cnn,A,mp3_128,Too much loss in at least one group
+cnn,A,mp3_32,Too much loss in at least one group
+cnn,A,mp3_64,Too much loss in at least one group
+cnn,A,opus_128,Too much loss in at least one group
+cnn,A,opus_32,Too much loss in at least one group
+cnn,A,opus_64,Too much loss in at least one group
+cnn,A,pcm8,Too much loss in at least one group
+cnn,A,pcm8_bestgain,Too much loss in at least one group
+cnn,A,sr16k,Too much loss in at least one group
+cnn,A,sr32k,Too much loss in at least one group
+cnn,A,sr8k,Too much loss in at least one group
+cnn,B,mp3_128,Acceptance not established for all groups
+cnn,B,mp3_32,Acceptance not established for all groups
+cnn,B,mp3_64,Acceptance not established for all groups
+cnn,B,opus_128,Acceptance not established for all groups
+cnn,B,opus_32,Acceptance not established for all groups
+cnn,B,opus_64,Acceptance not established for all groups
+cnn,B,pcm8,Acceptance not established for all groups
+cnn,B,sr16k,Acceptance not established for all groups
+cnn,B,sr32k,Acceptance not established for all groups
+cnn,B,sr8k,Acceptance not established for all groups

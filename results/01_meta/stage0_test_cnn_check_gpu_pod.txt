@@ -1,0 +1,11 @@
+CNN stop-and-restart check, 2026-11-01T02:58:38, device cuda (NVIDIA GeForce RTX 3090)
+job cnn_main_ref_s1_f0, 3 epochs, checkpoint after every epoch, each run in a new process
+[PASS] stop after epoch 1 leaves a checkpoint: exit code 1, 20 s
+[PASS] restart in a new process resumes from the checkpoint: exit code 0, epochs logged [1, 2, 3], 20 s
+[PASS] uninterrupted run: exit code 0, 20 s
+[PASS] logits saved as finite float32 for every test version: 13 versions
+[INFO] restarted against uninterrupted run: same predicted class for 100.0% of clip-versions, largest logit difference 0.116 (GPU kernels are not bit-repeatable)
+[INFO] training loss by epoch, restarted: [2.835, 0.1694, 0.0716], uninterrupted: [2.8347, 0.1709, 0.0719]
+[INFO] seconds per epoch (uninterrupted, one training alone): [1.1, 0.0, 0.0]
+
+OVERALL: PASS

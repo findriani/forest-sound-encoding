@@ -1,0 +1,20 @@
+Preprocessing timing benchmark, 1 November 2026
+Script: precheck/bench_preprocess.py, run as
+  python bench_preprocess.py "<Dataset>/FSC22.zip" 30
+Machine: laptop, Intel Core i5-8265U (4 cores, 8 threads), 12 GB RAM, no NVIDIA GPU,
+         Windows 10, Python 3.14.3, numpy 2.4.4, torch 2.11.0+cpu, soxr 1.1.0, ffmpeg 8.1 (gyan.dev full build)
+Work per source clip: read from zip and mono; soxr to 44.1 kHz; 32/16/8 kHz down and up;
+         8-bit TPDF; MP3 and Opus at 128/64/32 kbps via ffmpeg temp files (encode + decode);
+         48 kHz copies of all 11 versions; log-mel (2048 FFT, 441 hop, 128 mel) of all 11 versions.
+Single process. Console output, saved verbatim:
+
+30 clips, native rates [44100, 48000, 96000], 11 versions each, mel shape (128, 501)
+load        54.7 ms per source clip ( 4.0%)
+ref44k       5.5 ms per source clip ( 0.4%)
+rates       29.8 ms per source clip ( 2.2%)
+8bit         7.6 ms per source clip ( 0.5%)
+mp3        524.9 ms per source clip (38.1%)
+opus       578.6 ms per source clip (42.0%)
+to48k       62.5 ms per source clip ( 4.5%)
+logmel     115.1 ms per source clip ( 8.3%)
+total       1.38 s per source clip, single process

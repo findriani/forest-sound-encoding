@@ -1,0 +1,24 @@
+Quality-check report, 2026-11-01T03:54:06
+clips: 2467, clip-versions: 29381
+
+[PASS] finite values: 0 clip-versions not finite
+[FAIL] alignment: lag within 2 samples (45 us), or lag-0 correlation within 0.02 of the peak (periodic sounds): 43 clip-versions shifted, by version {'opus_32': 35, 'opus_128': 4, 'opus_64': 4}
+[INFO] lag of 1-2 samples (not corrected; far below the 10 ms frame step): {'opus_128': {-1: 56, -2: 10}, 'opus_32': {-2: 833, -1: 603}, 'opus_64': {-1: 64, -2: 10}}
+[INFO] 170 clip-versions peak at another lag with almost the same correlation (periodic sounds), by version {'opus_32': 126, 'opus_64': 22, 'opus_128': 20, 'sr16k': 1, 'mp3_32': 1}
+[PASS] MP3 decoded length 220,500 samples: lengths {220500: 6909}
+[PASS] Opus decoded length 240,000 samples at 48 kHz: lengths {240000: 6909}
+[PASS] lp12k: energy above cutoff below -60 dB: max -104.5 dB, median -142.0 dB
+[PASS] sr16k: energy above cutoff below -60 dB: max -116.9 dB, median -147.0 dB
+[PASS] sr32k: energy above cutoff below -60 dB: max -134.8 dB, median -171.2 dB
+[PASS] sr8k: energy above cutoff below -60 dB: max -98.6 dB, median -126.8 dB
+[PASS] 8-bit noise near -48.2 dBFS: median -48.16 dBFS, 5-95% -48.18 to -48.14
+[INFO] mp3_128: 130 clips exceed full scale after decoding (kept, not clipped); median SDR 21.5 dB
+[INFO] mp3_64: 173 clips exceed full scale after decoding (kept, not clipped); median SDR 19.5 dB
+[INFO] mp3_32: 217 clips exceed full scale after decoding (kept, not clipped); median SDR 16.1 dB
+[INFO] opus_128: 240 clips exceed full scale after decoding (kept, not clipped); median SDR 23.2 dB
+[INFO] opus_64: 255 clips exceed full scale after decoding (kept, not clipped); median SDR 16.9 dB
+[INFO] opus_32: 286 clips exceed full scale after decoding (kept, not clipped); median SDR 9.0 dB
+[INFO] downmix rules: {'mean': 1678, 'mono': 776, 'louder channel': 13}
+[PASS] louder-channel clips match the pre-check (main and ESC-50): 13 clips use the louder channel
+
+OVERALL: FAIL

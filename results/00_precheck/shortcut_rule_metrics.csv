@@ -1,0 +1,7 @@
+metric,value
+clips,2025.0
+sensitivity,0.9
+specificity,0.9936
+balanced_accuracy,0.9468000000000001
+accuracy,0.9866666666666667
+accuracy_always_other,0.9259259259259259

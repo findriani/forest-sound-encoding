@@ -1,0 +1,11 @@
+CNN stop-and-restart check, 2026-11-01T09:41:03, device cpu
+job cnn_main_ref_s1_f0, 3 epochs, checkpoint after every epoch, each run in a new process
+[PASS] stop after epoch 1 leaves a checkpoint: exit code 1, 29 s
+[PASS] restart in a new process resumes from the checkpoint: exit code 0, epochs logged [1, 2, 3], 60 s
+[PASS] uninterrupted run: exit code 0, 71 s
+[PASS] logits saved as finite float32 for every test version: 13 versions
+[PASS] restarted and uninterrupted runs give the same logits (CPU): largest difference 0.00e+00
+[INFO] training loss by epoch, restarted: [2.8345, 0.1825, 0.1029], uninterrupted: [2.8345, 0.1825, 0.1029]
+[INFO] seconds per epoch (uninterrupted, one training alone): [9.0, 10.0, 9.5]
+
+OVERALL: PASS

@@ -1,0 +1,1793 @@
+0 of 6 chunks already done; 6 to do with 32 workers
+[2026-11-01T02:36:43] done audit_only_000 (1/6, 30 s)
+
+$ suarahutan preprocess --workers 32 --chunks main_000,main_020,main_040,main_060,audit_only_000,esc_000
+1 of 6 chunks already done; 5 to do with 32 workers
+[2026-11-01T02:39:37] done esc_000 (1/5, 170 s)
+[2026-11-01T02:39:38] done main_020 (2/5, 171 s)
+[2026-11-01T02:39:38] done main_060 (3/5, 171 s)
+[2026-11-01T02:39:38] done main_040 (4/5, 171 s)
+[2026-11-01T02:39:39] done main_000 (5/5, 172 s)
+[PASS] preprocess stopped and resumed: 1 chunk(s) done when stopped, 6/6 after resuming; 222 s
+
+$ suarahutan preprocess --workers 1 --chunks main_020
+0 of 1 chunks already done; 1 to do with 1 workers
+[2026-11-01T02:43:10] done main_020 (1/1, 194 s)
+[PASS] redone chunk is identical: main_020: arrays True, measures True
+
+$ suarahutan pack --partial
+packed fsc22 ref: (125, 128, 501)
+packed fsc22 sr32k: (100, 128, 501)
+packed fsc22 sr16k: (100, 128, 501)
+packed fsc22 sr8k: (100, 128, 501)
+packed fsc22 pcm8: (100, 128, 501)
+packed fsc22 mp3_128: (100, 128, 501)
+packed fsc22 mp3_64: (100, 128, 501)
+packed fsc22 mp3_32: (100, 128, 501)
+packed fsc22 opus_128: (100, 128, 501)
+packed fsc22 opus_64: (100, 128, 501)
+packed fsc22 opus_32: (100, 128, 501)
+packed fsc22 pcm8_bestgain: (100, 128, 501)
+packed fsc22 lp12k: (125, 128, 501)
+packed esc50 ref: (25, 128, 501)
+packed esc50 sr32k: (25, 128, 501)
+packed esc50 sr16k: (25, 128, 501)
+packed esc50 sr8k: (25, 128, 501)
+packed esc50 pcm8: (25, 128, 501)
+packed esc50 mp3_128: (25, 128, 501)
+packed esc50 mp3_64: (25, 128, 501)
+packed esc50 mp3_32: (25, 128, 501)
+packed esc50 opus_128: (25, 128, 501)
+packed esc50 opus_64: (25, 128, 501)
+packed esc50 opus_32: (25, 128, 501)
+Quality-check report, 2026-11-01T02:43:31
+clips: 150, clip-versions: 1625
+
+[PASS] finite values: 0 clip-versions not finite
+[PASS] alignment: lag within 2 samples (45 us), or lag-0 correlation within 0.02 of the peak (periodic sounds): 0 clip-versions shifted
+[INFO] lag of 1-2 samples (not corrected; far below the 10 ms frame step): {'opus_128': {-1: 1}, 'opus_32': {-2: 40, -1: 34}, 'opus_64': {-1: 1}}
+[INFO] 9 clip-versions peak at another lag with almost the same correlation (periodic sounds), by version {'opus_32': 4, 'opus_64': 3, 'opus_128': 2}
+[PASS] MP3 decoded length 220,500 samples: lengths {220500: 375}
+[PASS] Opus decoded length 240,000 samples at 48 kHz: lengths {240000: 375}
+[PASS] lp12k: energy above cutoff below -60 dB: max -106.0 dB, median -137.6 dB
+[PASS] sr16k: energy above cutoff below -60 dB: max -123.6 dB, median -142.3 dB
+[PASS] sr32k: energy above cutoff below -60 dB: max -139.4 dB, median -168.0 dB
+[PASS] sr8k: energy above cutoff below -60 dB: max -101.0 dB, median -122.5 dB
+[PASS] 8-bit noise near -48.2 dBFS: median -48.16 dBFS, 5-95% -48.18 to -48.14
+[INFO] mp3_128: 8 clips exceed full scale after decoding (kept, not clipped); median SDR 20.0 dB
+[INFO] mp3_64: 12 clips exceed full scale after decoding (kept, not clipped); median SDR 17.6 dB
+[INFO] mp3_32: 15 clips exceed full scale after decoding (kept, not clipped); median SDR 14.1 dB
+[INFO] opus_128: 10 clips exceed full scale after decoding (kept, not clipped); median SDR 23.2 dB
+[INFO] opus_64: 13 clips exceed full scale after decoding (kept, not clipped); median SDR 15.3 dB
+[INFO] opus_32: 18 clips exceed full scale after decoding (kept, not clipped); median SDR 7.0 dB
+[INFO] downmix rules: {'mean': 105, 'mono': 42, 'louder channel': 3}
+[PASS] louder-channel clips match the pre-check (main and ESC-50): 3 clips use the louder channel
+
+OVERALL: PASS
+[PASS] quality-check report: see results/02_audio/qc_report.txt
+
+$ suarahutan pack --partial
+packed fsc22 ref: (125, 128, 501)
+packed fsc22 sr32k: (100, 128, 501)
+packed fsc22 sr16k: (100, 128, 501)
+packed fsc22 sr8k: (100, 128, 501)
+packed fsc22 pcm8: (100, 128, 501)
+packed fsc22 mp3_128: (100, 128, 501)
+packed fsc22 mp3_64: (100, 128, 501)
+packed fsc22 mp3_32: (100, 128, 501)
+packed fsc22 opus_128: (100, 128, 501)
+packed fsc22 opus_64: (100, 128, 501)
+packed fsc22 opus_32: (100, 128, 501)
+packed fsc22 pcm8_bestgain: (100, 128, 501)
+packed fsc22 lp12k: (125, 128, 501)
+packed esc50 ref: (25, 128, 501)
+packed esc50 sr32k: (25, 128, 501)
+packed esc50 sr16k: (25, 128, 501)
+packed esc50 sr8k: (25, 128, 501)
+packed esc50 pcm8: (25, 128, 501)
+packed esc50 mp3_128: (25, 128, 501)
+packed esc50 mp3_64: (25, 128, 501)
+packed esc50 mp3_32: (25, 128, 501)
+packed esc50 opus_128: (25, 128, 501)
+packed esc50 opus_64: (25, 128, 501)
+packed esc50 opus_32: (25, 128, 501)
+Quality-check report, 2026-11-01T02:43:49
+clips: 150, clip-versions: 1625
+
+[PASS] finite values: 0 clip-versions not finite
+[PASS] alignment: lag within 2 samples (45 us), or lag-0 correlation within 0.02 of the peak (periodic sounds): 0 clip-versions shifted
+[INFO] lag of 1-2 samples (not corrected; far below the 10 ms frame step): {'opus_128': {-1: 1}, 'opus_32': {-2: 40, -1: 34}, 'opus_64': {-1: 1}}
+[INFO] 9 clip-versions peak at another lag with almost the same correlation (periodic sounds), by version {'opus_32': 4, 'opus_64': 3, 'opus_128': 2}
+[PASS] MP3 decoded length 220,500 samples: lengths {220500: 375}
+[PASS] Opus decoded length 240,000 samples at 48 kHz: lengths {240000: 375}
+[PASS] lp12k: energy above cutoff below -60 dB: max -106.0 dB, median -137.6 dB
+[PASS] sr16k: energy above cutoff below -60 dB: max -123.6 dB, median -142.3 dB
+[FAIL] sr32k: energy above cutoff below -60 dB: max -20.0 dB, median -168.0 dB
+[PASS] sr8k: energy above cutoff below -60 dB: max -101.0 dB, median -122.5 dB
+[PASS] 8-bit noise near -48.2 dBFS: median -48.16 dBFS, 5-95% -48.18 to -48.14
+[INFO] mp3_128: 8 clips exceed full scale after decoding (kept, not clipped); median SDR 20.0 dB
+[INFO] mp3_64: 12 clips exceed full scale after decoding (kept, not clipped); median SDR 17.6 dB
+[INFO] mp3_32: 15 clips exceed full scale after decoding (kept, not clipped); median SDR 14.1 dB
+[INFO] opus_128: 10 clips exceed full scale after decoding (kept, not clipped); median SDR 23.2 dB
+[INFO] opus_64: 13 clips exceed full scale after decoding (kept, not clipped); median SDR 15.3 dB
+[INFO] opus_32: 18 clips exceed full scale after decoding (kept, not clipped); median SDR 7.0 dB
+[INFO] downmix rules: {'mean': 105, 'mono': 42, 'louder channel': 3}
+[PASS] louder-channel clips match the pre-check (main and ESC-50): 3 clips use the louder channel
+
+OVERALL: FAIL
+Quality checks FAILED: see results/02_audio/qc_report.txt. After investigating, rerun `pack --accept-qc "reason"` to continue anyway.
+
+$ suarahutan pack --partial
+packed fsc22 ref: (125, 128, 501)
+packed fsc22 sr32k: (100, 128, 501)
+packed fsc22 sr16k: (100, 128, 501)
+packed fsc22 sr8k: (100, 128, 501)
+packed fsc22 pcm8: (100, 128, 501)
+packed fsc22 mp3_128: (100, 128, 501)
+packed fsc22 mp3_64: (100, 128, 501)
+packed fsc22 mp3_32: (100, 128, 501)
+packed fsc22 opus_128: (100, 128, 501)
+packed fsc22 opus_64: (100, 128, 501)
+packed fsc22 opus_32: (100, 128, 501)
+packed fsc22 pcm8_bestgain: (100, 128, 501)
+packed fsc22 lp12k: (125, 128, 501)
+packed esc50 ref: (25, 128, 501)
+packed esc50 sr32k: (25, 128, 501)
+packed esc50 sr16k: (25, 128, 501)
+packed esc50 sr8k: (25, 128, 501)
+packed esc50 pcm8: (25, 128, 501)
+packed esc50 mp3_128: (25, 128, 501)
+packed esc50 mp3_64: (25, 128, 501)
+packed esc50 mp3_32: (25, 128, 501)
+packed esc50 opus_128: (25, 128, 501)
+packed esc50 opus_64: (25, 128, 501)
+packed esc50 opus_32: (25, 128, 501)
+Quality-check report, 2026-11-01T02:44:07
+clips: 150, clip-versions: 1625
+
+[PASS] finite values: 0 clip-versions not finite
+[PASS] alignment: lag within 2 samples (45 us), or lag-0 correlation within 0.02 of the peak (periodic sounds): 0 clip-versions shifted
+[INFO] lag of 1-2 samples (not corrected; far below the 10 ms frame step): {'opus_128': {-1: 1}, 'opus_32': {-2: 40, -1: 34}, 'opus_64': {-1: 1}}
+[INFO] 9 clip-versions peak at another lag with almost the same correlation (periodic sounds), by version {'opus_32': 4, 'opus_64': 3, 'opus_128': 2}
+[PASS] MP3 decoded length 220,500 samples: lengths {220500: 375}
+[PASS] Opus decoded length 240,000 samples at 48 kHz: lengths {240000: 375}
+[PASS] lp12k: energy above cutoff below -60 dB: max -106.0 dB, median -137.6 dB
+[PASS] sr16k: energy above cutoff below -60 dB: max -123.6 dB, median -142.3 dB
+[PASS] sr32k: energy above cutoff below -60 dB: max -139.4 dB, median -168.0 dB
+[PASS] sr8k: energy above cutoff below -60 dB: max -101.0 dB, median -122.5 dB
+[PASS] 8-bit noise near -48.2 dBFS: median -48.16 dBFS, 5-95% -48.18 to -48.14
+[INFO] mp3_128: 8 clips exceed full scale after decoding (kept, not clipped); median SDR 20.0 dB
+[INFO] mp3_64: 12 clips exceed full scale after decoding (kept, not clipped); median SDR 17.6 dB
+[INFO] mp3_32: 15 clips exceed full scale after decoding (kept, not clipped); median SDR 14.1 dB
+[INFO] opus_128: 10 clips exceed full scale after decoding (kept, not clipped); median SDR 23.2 dB
+[INFO] opus_64: 13 clips exceed full scale after decoding (kept, not clipped); median SDR 15.3 dB
+[INFO] opus_32: 18 clips exceed full scale after decoding (kept, not clipped); median SDR 7.0 dB
+[INFO] downmix rules: {'mean': 105, 'mono': 42, 'louder channel': 3}
+[PASS] louder-channel clips match the pre-check (main and ESC-50): 3 clips use the louder channel
+
+OVERALL: PASS
+[PASS] failed quality check stops packing: one clip's energy above the cutoff set to -20 dB: exit code 2, report FAIL True; restored: PASS True
+
+$ suarahutan clap --fake --partial
+CLAP: 59 chunk-versions to embed on cuda
+[2026-11-01T02:44:29] CLAP 20/59 (5 s)
+[2026-11-01T02:44:30] CLAP 40/59 (7 s)
+[2026-11-01T02:44:32] CLAP 59/59 (9 s)
+packed CLAP fsc22 ref: 100
+packed CLAP fsc22 sr32k: 100
+packed CLAP fsc22 sr16k: 100
+packed CLAP fsc22 sr8k: 100
+packed CLAP fsc22 pcm8: 100
+packed CLAP fsc22 mp3_128: 100
+packed CLAP fsc22 mp3_64: 100
+packed CLAP fsc22 mp3_32: 100
+packed CLAP fsc22 opus_128: 100
+packed CLAP fsc22 opus_64: 100
+packed CLAP fsc22 opus_32: 100
+packed CLAP fsc22 pcm8_bestgain: 100
+packed CLAP esc50 ref: 25
+packed CLAP esc50 sr32k: 25
+packed CLAP esc50 sr16k: 25
+packed CLAP esc50 sr8k: 25
+packed CLAP esc50 pcm8: 25
+packed CLAP esc50 mp3_128: 25
+packed CLAP esc50 mp3_64: 25
+packed CLAP esc50 mp3_32: 25
+packed CLAP esc50 opus_128: 25
+packed CLAP esc50 opus_64: 25
+packed CLAP esc50 opus_32: 25
+
+$ suarahutan clap-check --fake
+CLAP check, 2026-11-01T02:44:41, device cuda (stand-in model, test only)
+[PASS] shape, finite, unit length: shape (4, 512), norms 1.000000 to 1.000000
+[PASS] same input twice gives the same embedding: lowest cosine 1.00000000
+[PASS] alone or in a batch gives the same embedding: lowest cosine 1.00000000
+[PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 2.75e-03
+[INFO] package's int16 path on the same input: cosine to the clipped copy 1.000000, to the float path 0.997254
+[INFO] loudest decoded clip fsc22:16_11637 mp3_32: peak 1.581, 838 samples over full scale; the int16 path would move its embedding to cosine 0.992890
+[INFO] reference clips within full scale: float vs int16 path cosine 1.000000 at the lowest
+
+OVERALL: PASS
+[PASS] CLAP check (stand-in model): [PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 2.75e-03
+
+$ suarahutan clap-check
+/workspace/suarahutan/env/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.10/site-packages/torch/functional.py:534: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:3595.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/workspace/suarahutan/env/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Some weights of the model checkpoint at roberta-base were not used when initializing RobertaModel: ['lm_head.layer_norm.weight', 'lm_head.dense.weight', 'lm_head.bias', 'lm_head.dense.bias', 'lm_head.layer_norm.bias']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Load the specified checkpoint /workspace/suarahutan/cache/630k-audioset-best.pt from users.
+Load Checkpoint...
+logit_scale_a 	 Loaded
+logit_scale_t 	 Loaded
+audio_branch.spectrogram_extractor.stft.conv_real.weight 	 Loaded
+audio_branch.spectrogram_extractor.stft.conv_imag.weight 	 Loaded
+audio_branch.logmel_extractor.melW 	 Loaded
+audio_branch.bn0.weight 	 Loaded
+audio_branch.bn0.bias 	 Loaded
+audio_branch.patch_embed.proj.weight 	 Loaded
+audio_branch.patch_embed.proj.bias 	 Loaded
+audio_branch.patch_embed.norm.weight 	 Loaded
+audio_branch.patch_embed.norm.bias 	 Loaded
+audio_branch.layers.0.blocks.0.norm1.weight 	 Loaded
+audio_branch.layers.0.blocks.0.norm1.bias 	 Loaded
+audio_branch.layers.0.blocks.0.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.0.blocks.0.attn.qkv.weight 	 Loaded
+audio_branch.layers.0.blocks.0.attn.qkv.bias 	 Loaded
+audio_branch.layers.0.blocks.0.attn.proj.weight 	 Loaded
+audio_branch.layers.0.blocks.0.attn.proj.bias 	 Loaded
+audio_branch.layers.0.blocks.0.norm2.weight 	 Loaded
+audio_branch.layers.0.blocks.0.norm2.bias 	 Loaded
+audio_branch.layers.0.blocks.0.mlp.fc1.weight 	 Loaded
+audio_branch.layers.0.blocks.0.mlp.fc1.bias 	 Loaded
+audio_branch.layers.0.blocks.0.mlp.fc2.weight 	 Loaded
+audio_branch.layers.0.blocks.0.mlp.fc2.bias 	 Loaded
+audio_branch.layers.0.blocks.1.norm1.weight 	 Loaded
+audio_branch.layers.0.blocks.1.norm1.bias 	 Loaded
+audio_branch.layers.0.blocks.1.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.0.blocks.1.attn.qkv.weight 	 Loaded
+audio_branch.layers.0.blocks.1.attn.qkv.bias 	 Loaded
+audio_branch.layers.0.blocks.1.attn.proj.weight 	 Loaded
+audio_branch.layers.0.blocks.1.attn.proj.bias 	 Loaded
+audio_branch.layers.0.blocks.1.norm2.weight 	 Loaded
+audio_branch.layers.0.blocks.1.norm2.bias 	 Loaded
+audio_branch.layers.0.blocks.1.mlp.fc1.weight 	 Loaded
+audio_branch.layers.0.blocks.1.mlp.fc1.bias 	 Loaded
+audio_branch.layers.0.blocks.1.mlp.fc2.weight 	 Loaded
+audio_branch.layers.0.blocks.1.mlp.fc2.bias 	 Loaded
+audio_branch.layers.0.downsample.reduction.weight 	 Loaded
+audio_branch.layers.0.downsample.norm.weight 	 Loaded
+audio_branch.layers.0.downsample.norm.bias 	 Loaded
+audio_branch.layers.1.blocks.0.norm1.weight 	 Loaded
+audio_branch.layers.1.blocks.0.norm1.bias 	 Loaded
+audio_branch.layers.1.blocks.0.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.1.blocks.0.attn.qkv.weight 	 Loaded
+audio_branch.layers.1.blocks.0.attn.qkv.bias 	 Loaded
+audio_branch.layers.1.blocks.0.attn.proj.weight 	 Loaded
+audio_branch.layers.1.blocks.0.attn.proj.bias 	 Loaded
+audio_branch.layers.1.blocks.0.norm2.weight 	 Loaded
+audio_branch.layers.1.blocks.0.norm2.bias 	 Loaded
+audio_branch.layers.1.blocks.0.mlp.fc1.weight 	 Loaded
+audio_branch.layers.1.blocks.0.mlp.fc1.bias 	 Loaded
+audio_branch.layers.1.blocks.0.mlp.fc2.weight 	 Loaded
+audio_branch.layers.1.blocks.0.mlp.fc2.bias 	 Loaded
+audio_branch.layers.1.blocks.1.norm1.weight 	 Loaded
+audio_branch.layers.1.blocks.1.norm1.bias 	 Loaded
+audio_branch.layers.1.blocks.1.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.1.blocks.1.attn.qkv.weight 	 Loaded
+audio_branch.layers.1.blocks.1.attn.qkv.bias 	 Loaded
+audio_branch.layers.1.blocks.1.attn.proj.weight 	 Loaded
+audio_branch.layers.1.blocks.1.attn.proj.bias 	 Loaded
+audio_branch.layers.1.blocks.1.norm2.weight 	 Loaded
+audio_branch.layers.1.blocks.1.norm2.bias 	 Loaded
+audio_branch.layers.1.blocks.1.mlp.fc1.weight 	 Loaded
+audio_branch.layers.1.blocks.1.mlp.fc1.bias 	 Loaded
+audio_branch.layers.1.blocks.1.mlp.fc2.weight 	 Loaded
+audio_branch.layers.1.blocks.1.mlp.fc2.bias 	 Loaded
+audio_branch.layers.1.downsample.reduction.weight 	 Loaded
+audio_branch.layers.1.downsample.norm.weight 	 Loaded
+audio_branch.layers.1.downsample.norm.bias 	 Loaded
+audio_branch.layers.2.blocks.0.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.0.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.0.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.0.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.0.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.0.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.0.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.0.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.0.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.0.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.0.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.0.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.0.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.blocks.1.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.1.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.1.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.1.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.1.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.1.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.1.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.1.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.1.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.1.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.1.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.1.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.1.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.blocks.2.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.2.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.2.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.2.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.2.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.2.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.2.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.2.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.2.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.2.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.2.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.2.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.2.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.blocks.3.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.3.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.3.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.3.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.3.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.3.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.3.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.3.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.3.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.3.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.3.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.3.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.3.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.blocks.4.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.4.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.4.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.4.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.4.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.4.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.4.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.4.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.4.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.4.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.4.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.4.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.4.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.blocks.5.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.5.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.5.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.5.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.5.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.5.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.5.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.5.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.5.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.5.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.5.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.5.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.5.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.downsample.reduction.weight 	 Loaded
+audio_branch.layers.2.downsample.norm.weight 	 Loaded
+audio_branch.layers.2.downsample.norm.bias 	 Loaded
+audio_branch.layers.3.blocks.0.norm1.weight 	 Loaded
+audio_branch.layers.3.blocks.0.norm1.bias 	 Loaded
+audio_branch.layers.3.blocks.0.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.3.blocks.0.attn.qkv.weight 	 Loaded
+audio_branch.layers.3.blocks.0.attn.qkv.bias 	 Loaded
+audio_branch.layers.3.blocks.0.attn.proj.weight 	 Loaded
+audio_branch.layers.3.blocks.0.attn.proj.bias 	 Loaded
+audio_branch.layers.3.blocks.0.norm2.weight 	 Loaded
+audio_branch.layers.3.blocks.0.norm2.bias 	 Loaded
+audio_branch.layers.3.blocks.0.mlp.fc1.weight 	 Loaded
+audio_branch.layers.3.blocks.0.mlp.fc1.bias 	 Loaded
+audio_branch.layers.3.blocks.0.mlp.fc2.weight 	 Loaded
+audio_branch.layers.3.blocks.0.mlp.fc2.bias 	 Loaded
+audio_branch.layers.3.blocks.1.norm1.weight 	 Loaded
+audio_branch.layers.3.blocks.1.norm1.bias 	 Loaded
+audio_branch.layers.3.blocks.1.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.3.blocks.1.attn.qkv.weight 	 Loaded
+audio_branch.layers.3.blocks.1.attn.qkv.bias 	 Loaded
+audio_branch.layers.3.blocks.1.attn.proj.weight 	 Loaded
+audio_branch.layers.3.blocks.1.attn.proj.bias 	 Loaded
+audio_branch.layers.3.blocks.1.norm2.weight 	 Loaded
+audio_branch.layers.3.blocks.1.norm2.bias 	 Loaded
+audio_branch.layers.3.blocks.1.mlp.fc1.weight 	 Loaded
+audio_branch.layers.3.blocks.1.mlp.fc1.bias 	 Loaded
+audio_branch.layers.3.blocks.1.mlp.fc2.weight 	 Loaded
+audio_branch.layers.3.blocks.1.mlp.fc2.bias 	 Loaded
+audio_branch.norm.weight 	 Loaded
+audio_branch.norm.bias 	 Loaded
+audio_branch.tscam_conv.weight 	 Loaded
+audio_branch.tscam_conv.bias 	 Loaded
+audio_branch.head.weight 	 Loaded
+audio_branch.head.bias 	 Loaded
+text_branch.embeddings.word_embeddings.weight 	 Loaded
+text_branch.embeddings.position_embeddings.weight 	 Loaded
+text_branch.embeddings.token_type_embeddings.weight 	 Loaded
+text_branch.embeddings.LayerNorm.weight 	 Loaded
+text_branch.embeddings.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.0.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.0.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.0.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.0.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.0.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.0.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.0.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.0.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.0.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.0.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.0.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.0.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.0.output.dense.weight 	 Loaded
+text_branch.encoder.layer.0.output.dense.bias 	 Loaded
+text_branch.encoder.layer.0.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.0.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.1.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.1.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.1.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.1.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.1.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.1.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.1.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.1.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.1.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.1.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.1.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.1.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.1.output.dense.weight 	 Loaded
+text_branch.encoder.layer.1.output.dense.bias 	 Loaded
+text_branch.encoder.layer.1.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.1.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.2.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.2.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.2.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.2.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.2.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.2.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.2.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.2.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.2.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.2.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.2.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.2.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.2.output.dense.weight 	 Loaded
+text_branch.encoder.layer.2.output.dense.bias 	 Loaded
+text_branch.encoder.layer.2.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.2.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.3.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.3.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.3.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.3.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.3.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.3.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.3.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.3.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.3.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.3.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.3.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.3.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.3.output.dense.weight 	 Loaded
+text_branch.encoder.layer.3.output.dense.bias 	 Loaded
+text_branch.encoder.layer.3.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.3.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.4.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.4.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.4.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.4.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.4.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.4.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.4.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.4.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.4.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.4.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.4.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.4.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.4.output.dense.weight 	 Loaded
+text_branch.encoder.layer.4.output.dense.bias 	 Loaded
+text_branch.encoder.layer.4.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.4.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.5.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.5.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.5.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.5.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.5.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.5.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.5.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.5.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.5.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.5.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.5.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.5.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.5.output.dense.weight 	 Loaded
+text_branch.encoder.layer.5.output.dense.bias 	 Loaded
+text_branch.encoder.layer.5.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.5.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.6.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.6.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.6.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.6.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.6.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.6.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.6.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.6.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.6.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.6.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.6.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.6.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.6.output.dense.weight 	 Loaded
+text_branch.encoder.layer.6.output.dense.bias 	 Loaded
+text_branch.encoder.layer.6.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.6.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.7.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.7.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.7.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.7.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.7.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.7.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.7.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.7.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.7.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.7.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.7.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.7.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.7.output.dense.weight 	 Loaded
+text_branch.encoder.layer.7.output.dense.bias 	 Loaded
+text_branch.encoder.layer.7.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.7.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.8.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.8.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.8.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.8.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.8.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.8.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.8.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.8.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.8.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.8.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.8.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.8.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.8.output.dense.weight 	 Loaded
+text_branch.encoder.layer.8.output.dense.bias 	 Loaded
+text_branch.encoder.layer.8.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.8.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.9.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.9.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.9.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.9.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.9.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.9.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.9.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.9.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.9.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.9.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.9.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.9.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.9.output.dense.weight 	 Loaded
+text_branch.encoder.layer.9.output.dense.bias 	 Loaded
+text_branch.encoder.layer.9.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.9.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.10.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.10.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.10.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.10.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.10.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.10.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.10.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.10.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.10.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.10.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.10.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.10.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.10.output.dense.weight 	 Loaded
+text_branch.encoder.layer.10.output.dense.bias 	 Loaded
+text_branch.encoder.layer.10.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.10.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.11.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.11.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.11.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.11.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.11.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.11.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.11.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.11.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.11.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.11.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.11.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.11.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.11.output.dense.weight 	 Loaded
+text_branch.encoder.layer.11.output.dense.bias 	 Loaded
+text_branch.encoder.layer.11.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.11.output.LayerNorm.bias 	 Loaded
+text_branch.pooler.dense.weight 	 Loaded
+text_branch.pooler.dense.bias 	 Loaded
+text_transform.sequential.0.weight 	 Loaded
+text_transform.sequential.0.bias 	 Loaded
+text_transform.sequential.3.weight 	 Loaded
+text_transform.sequential.3.bias 	 Loaded
+text_projection.0.weight 	 Loaded
+text_projection.0.bias 	 Loaded
+text_projection.2.weight 	 Loaded
+text_projection.2.bias 	 Loaded
+audio_transform.sequential.0.weight 	 Loaded
+audio_transform.sequential.0.bias 	 Loaded
+audio_transform.sequential.3.weight 	 Loaded
+audio_transform.sequential.3.bias 	 Loaded
+audio_projection.0.weight 	 Loaded
+audio_projection.0.bias 	 Loaded
+audio_projection.2.weight 	 Loaded
+audio_projection.2.bias 	 Loaded
+CLAP check, 2026-11-01T02:45:19, device cuda
+laion_clap 1.1.7, transformers 4.30.2, torch 2.5.1+cu121; checkpoint /workspace/suarahutan/cache/630k-audioset-best.pt (1864 MB, sha256 8053c9775516af2f4902e1e8281e356cc1bf7a85e8b761908170767b77c3f037)
+[PASS] shape, finite, unit length: shape (4, 512), norms 1.000000 to 1.000000
+[PASS] same input twice gives the same embedding: lowest cosine 1.00000000
+[PASS] alone or in a batch gives the same embedding: lowest cosine 1.00000000
+[PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 6.93e-03
+[INFO] package's int16 path on the same input: cosine to the clipped copy 1.000000, to the float path 0.993064
+[INFO] loudest decoded clip fsc22:16_11637 mp3_32: peak 1.581, 838 samples over full scale; the int16 path would move its embedding to cosine 0.965125
+[INFO] reference clips within full scale: float vs int16 path cosine 0.999035 at the lowest
+[INFO] zero-shot sanity check: 4 of 4 reference clips named correctly among 24 classes (chance about 1)
+
+OVERALL: PASS
+[PASS] CLAP check (real model): [PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 6.93e-03; [INFO] zero-shot sanity check: 4 of 4 reference clips named correctly among 24 classes (chance about 1)
+
+$ suarahutan neardup --top 20
+ rank   cosine          uid_a          uid_b       file_a       file_b        cls_a        cls_b             recording_a             recording_b                                source_a                                                           source_b   pair_type          reason decision note
+    1 0.999644  fsc22:7_10756  fsc22:7_10761  7_10756.wav  7_10761.wav  TreeFalling  TreeFalling src:tree-felli_07058031 src:wooden-cra_07022334                 tree-felli_07058031.wav                                            wooden-cra_07022334.wav fsc22-fsc22 CLAP similarity              
+    2 0.999531 fsc22:16_11644 fsc22:16_11648 16_11644.wav 16_11648.wav         Chop         Chop               fs:258039               fs:258038 258039__jagadamba__chopping-wood-02.wav                   258038__jagadamba__chopping-wood-02-2-reverb.wav fsc22-fsc22 CLAP similarity              
+    3 0.999222  fsc22:7_10758  fsc22:7_10774  7_10758.wav  7_10774.wav  TreeFalling  TreeFalling src:tree-felli_07058029      src:felli_07058029                 tree-felli_07058029.wav                                                 felli_07058029.wav fsc22-fsc22 CLAP similarity              
+    4 0.998449  fsc22:7_10757  fsc22:7_10758  7_10757.wav  7_10758.wav  TreeFalling  TreeFalling src:wooden-cra_07022332 src:tree-felli_07058029                 wooden-cra_07022332.wav                                            tree-felli_07058029.wav fsc22-fsc22 CLAP similarity              
+    5 0.997211  fsc22:7_10774  fsc22:7_10775  7_10774.wav  7_10775.wav  TreeFalling  TreeFalling      src:felli_07058029               fs:553193                      felli_07058029.wav                                                       553193_A.wav fsc22-fsc22 CLAP similarity              
+    6 0.997110  fsc22:7_10757  fsc22:7_10774  7_10757.wav  7_10774.wav  TreeFalling  TreeFalling src:wooden-cra_07022332      src:felli_07058029                 wooden-cra_07022332.wav                                                 felli_07058029.wav fsc22-fsc22 CLAP similarity              
+    7 0.995625  fsc22:7_10758  fsc22:7_10775  7_10758.wav  7_10775.wav  TreeFalling  TreeFalling src:tree-felli_07058029               fs:553193                 tree-felli_07058029.wav                                                       553193_A.wav fsc22-fsc22 CLAP similarity              
+    8 0.993184  fsc22:7_10752  fsc22:7_10761  7_10752.wav  7_10761.wav  TreeFalling  TreeFalling src:tree-felli_07054076 src:wooden-cra_07022334                 tree-felli_07054076.wav                                            wooden-cra_07022334.wav fsc22-fsc22 CLAP similarity              
+    9 0.992628  fsc22:7_10753  fsc22:7_10760  7_10753.wav  7_10760.wav  TreeFalling  TreeFalling src:tree-felli_07054077 src:tree-felli_07058030                 tree-felli_07054077.wav                                            tree-felli_07058030.wav fsc22-fsc22 CLAP similarity              
+   10 0.992198 fsc22:23_12320 fsc22:23_12321 23_12320.wav 23_12321.wav BirdChirping BirdChirping                    fs:8                fs:27418                                   8.wav 27418__ermine__061216-17-00-rampisham-rook-roost-mkh30-40 (1)7.wav fsc22-fsc22 CLAP similarity              
+[PASS] near-duplicate list includes the TreeFalling file-name pair: 54 pairs, by reason {'CLAP similarity': 54}
+
+$ suarahutan folds
+/workspace/suarahutan/code/suarahutan/folds.py:75: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  f[c] = f[c].fillna(False).astype(bool)
+/workspace/suarahutan/code/suarahutan/folds.py:75: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  f[c] = f[c].fillna(False).astype(bool)
+/workspace/suarahutan/code/suarahutan/folds.py:75: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  f[c] = f[c].fillna(False).astype(bool)
+/workspace/suarahutan/code/suarahutan/folds.py:75: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  f[c] = f[c].fillna(False).astype(bool)
+/workspace/suarahutan/code/suarahutan/folds.py:75: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  f[c] = f[c].fillna(False).astype(bool)
+/workspace/suarahutan/code/suarahutan/folds.py:75: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  f[c] = f[c].fillna(False).astype(bool)
+/workspace/suarahutan/code/suarahutan/folds.py:75: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  f[c] = f[c].fillna(False).astype(bool)
+/workspace/suarahutan/code/suarahutan/folds.py:75: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  f[c] = f[c].fillna(False).astype(bool)
+/workspace/suarahutan/code/suarahutan/folds.py:75: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  f[c] = f[c].fillna(False).astype(bool)
+/workspace/suarahutan/code/suarahutan/folds.py:75: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  f[c] = f[c].fillna(False).astype(bool)
+some class is missing from a main test fold
+command failed: folds
+0 of 6 chunks already done; 6 to do with 32 workers
+[2026-11-01T02:52:04] FAILED audit_only_000 (see logs/preprocess_errors.log)
+[2026-11-01T02:52:04] FAILED esc_000 (see logs/preprocess_errors.log)
+[2026-11-01T02:52:04] FAILED main_000 (see logs/preprocess_errors.log)
+[2026-11-01T02:52:04] FAILED main_020 (see logs/preprocess_errors.log)
+[2026-11-01T02:52:04] FAILED main_040 (see logs/preprocess_errors.log)
+[2026-11-01T02:52:04] FAILED main_060 (see logs/preprocess_errors.log)
+6 chunks failed; rerun the same command to retry them
+Traceback (most recent call last):
+  File "/workspace/suarahutan/code/tests/stage0_test.py", line 246, in <module>
+    main()
+  File "/workspace/suarahutan/code/tests/stage0_test.py", line 88, in main
+    kill_tree(p)
+  File "/workspace/suarahutan/code/tests/stage0_test.py", line 35, in kill_tree
+    os.killpg(p.pid, signal.SIGKILL)
+ProcessLookupError: [Errno 3] No such process
+0 of 6 chunks already done; 6 to do with 32 workers
+[2026-11-01T02:53:46] done audit_only_000 (1/6, 27 s)
+
+$ suarahutan preprocess --workers 32 --chunks main_000,main_020,main_040,main_060,audit_only_000,esc_000
+1 of 6 chunks already done; 5 to do with 32 workers
+[2026-11-01T02:54:56] done esc_000 (1/5, 63 s)
+[2026-11-01T02:54:58] done main_040 (2/5, 65 s)
+[2026-11-01T02:54:59] done main_000 (3/5, 66 s)
+[2026-11-01T02:55:00] done main_060 (4/5, 67 s)
+[2026-11-01T02:55:01] done main_020 (5/5, 68 s)
+[PASS] preprocess stopped and resumed: 1 chunk(s) done when stopped, 6/6 after resuming; 115 s
+
+$ suarahutan preprocess --workers 1 --chunks main_020
+0 of 1 chunks already done; 1 to do with 1 workers
+[2026-11-01T02:56:04] done main_020 (1/1, 50 s)
+[PASS] redone chunk is identical: main_020: arrays True, measures True
+
+$ suarahutan pack --partial
+packed fsc22 ref: (125, 128, 501)
+packed fsc22 sr32k: (100, 128, 501)
+packed fsc22 sr16k: (100, 128, 501)
+packed fsc22 sr8k: (100, 128, 501)
+packed fsc22 pcm8: (100, 128, 501)
+packed fsc22 mp3_128: (100, 128, 501)
+packed fsc22 mp3_64: (100, 128, 501)
+packed fsc22 mp3_32: (100, 128, 501)
+packed fsc22 opus_128: (100, 128, 501)
+packed fsc22 opus_64: (100, 128, 501)
+packed fsc22 opus_32: (100, 128, 501)
+packed fsc22 pcm8_bestgain: (100, 128, 501)
+packed fsc22 lp12k: (125, 128, 501)
+packed esc50 ref: (25, 128, 501)
+packed esc50 sr32k: (25, 128, 501)
+packed esc50 sr16k: (25, 128, 501)
+packed esc50 sr8k: (25, 128, 501)
+packed esc50 pcm8: (25, 128, 501)
+packed esc50 mp3_128: (25, 128, 501)
+packed esc50 mp3_64: (25, 128, 501)
+packed esc50 mp3_32: (25, 128, 501)
+packed esc50 opus_128: (25, 128, 501)
+packed esc50 opus_64: (25, 128, 501)
+packed esc50 opus_32: (25, 128, 501)
+Quality-check report, 2026-11-01T02:56:20
+clips: 150, clip-versions: 1625
+
+[PASS] finite values: 0 clip-versions not finite
+[PASS] alignment: lag within 2 samples (45 us), or lag-0 correlation within 0.02 of the peak (periodic sounds): 0 clip-versions shifted
+[INFO] lag of 1-2 samples (not corrected; far below the 10 ms frame step): {'opus_128': {-1: 1}, 'opus_32': {-2: 40, -1: 34}, 'opus_64': {-1: 1}}
+[INFO] 9 clip-versions peak at another lag with almost the same correlation (periodic sounds), by version {'opus_32': 4, 'opus_64': 3, 'opus_128': 2}
+[PASS] MP3 decoded length 220,500 samples: lengths {220500: 375}
+[PASS] Opus decoded length 240,000 samples at 48 kHz: lengths {240000: 375}
+[PASS] lp12k: energy above cutoff below -60 dB: max -106.0 dB, median -137.6 dB
+[PASS] sr16k: energy above cutoff below -60 dB: max -123.6 dB, median -142.3 dB
+[PASS] sr32k: energy above cutoff below -60 dB: max -139.4 dB, median -168.0 dB
+[PASS] sr8k: energy above cutoff below -60 dB: max -101.0 dB, median -122.5 dB
+[PASS] 8-bit noise near -48.2 dBFS: median -48.16 dBFS, 5-95% -48.18 to -48.14
+[INFO] mp3_128: 8 clips exceed full scale after decoding (kept, not clipped); median SDR 20.0 dB
+[INFO] mp3_64: 12 clips exceed full scale after decoding (kept, not clipped); median SDR 17.6 dB
+[INFO] mp3_32: 15 clips exceed full scale after decoding (kept, not clipped); median SDR 14.1 dB
+[INFO] opus_128: 10 clips exceed full scale after decoding (kept, not clipped); median SDR 23.2 dB
+[INFO] opus_64: 13 clips exceed full scale after decoding (kept, not clipped); median SDR 15.3 dB
+[INFO] opus_32: 18 clips exceed full scale after decoding (kept, not clipped); median SDR 7.0 dB
+[INFO] downmix rules: {'mean': 105, 'mono': 42, 'louder channel': 3}
+[PASS] louder-channel clips match the pre-check (main and ESC-50): 3 clips use the louder channel
+
+OVERALL: PASS
+[PASS] quality-check report: see results/02_audio/qc_report.txt
+
+$ suarahutan pack --partial
+packed fsc22 ref: (125, 128, 501)
+packed fsc22 sr32k: (100, 128, 501)
+packed fsc22 sr16k: (100, 128, 501)
+packed fsc22 sr8k: (100, 128, 501)
+packed fsc22 pcm8: (100, 128, 501)
+packed fsc22 mp3_128: (100, 128, 501)
+packed fsc22 mp3_64: (100, 128, 501)
+packed fsc22 mp3_32: (100, 128, 501)
+packed fsc22 opus_128: (100, 128, 501)
+packed fsc22 opus_64: (100, 128, 501)
+packed fsc22 opus_32: (100, 128, 501)
+packed fsc22 pcm8_bestgain: (100, 128, 501)
+packed fsc22 lp12k: (125, 128, 501)
+packed esc50 ref: (25, 128, 501)
+packed esc50 sr32k: (25, 128, 501)
+packed esc50 sr16k: (25, 128, 501)
+packed esc50 sr8k: (25, 128, 501)
+packed esc50 pcm8: (25, 128, 501)
+packed esc50 mp3_128: (25, 128, 501)
+packed esc50 mp3_64: (25, 128, 501)
+packed esc50 mp3_32: (25, 128, 501)
+packed esc50 opus_128: (25, 128, 501)
+packed esc50 opus_64: (25, 128, 501)
+packed esc50 opus_32: (25, 128, 501)
+Quality-check report, 2026-11-01T02:56:38
+clips: 150, clip-versions: 1625
+
+[PASS] finite values: 0 clip-versions not finite
+[PASS] alignment: lag within 2 samples (45 us), or lag-0 correlation within 0.02 of the peak (periodic sounds): 0 clip-versions shifted
+[INFO] lag of 1-2 samples (not corrected; far below the 10 ms frame step): {'opus_128': {-1: 1}, 'opus_32': {-2: 40, -1: 34}, 'opus_64': {-1: 1}}
+[INFO] 9 clip-versions peak at another lag with almost the same correlation (periodic sounds), by version {'opus_32': 4, 'opus_64': 3, 'opus_128': 2}
+[PASS] MP3 decoded length 220,500 samples: lengths {220500: 375}
+[PASS] Opus decoded length 240,000 samples at 48 kHz: lengths {240000: 375}
+[PASS] lp12k: energy above cutoff below -60 dB: max -106.0 dB, median -137.6 dB
+[PASS] sr16k: energy above cutoff below -60 dB: max -123.6 dB, median -142.3 dB
+[FAIL] sr32k: energy above cutoff below -60 dB: max -20.0 dB, median -168.0 dB
+[PASS] sr8k: energy above cutoff below -60 dB: max -101.0 dB, median -122.5 dB
+[PASS] 8-bit noise near -48.2 dBFS: median -48.16 dBFS, 5-95% -48.18 to -48.14
+[INFO] mp3_128: 8 clips exceed full scale after decoding (kept, not clipped); median SDR 20.0 dB
+[INFO] mp3_64: 12 clips exceed full scale after decoding (kept, not clipped); median SDR 17.6 dB
+[INFO] mp3_32: 15 clips exceed full scale after decoding (kept, not clipped); median SDR 14.1 dB
+[INFO] opus_128: 10 clips exceed full scale after decoding (kept, not clipped); median SDR 23.2 dB
+[INFO] opus_64: 13 clips exceed full scale after decoding (kept, not clipped); median SDR 15.3 dB
+[INFO] opus_32: 18 clips exceed full scale after decoding (kept, not clipped); median SDR 7.0 dB
+[INFO] downmix rules: {'mean': 105, 'mono': 42, 'louder channel': 3}
+[PASS] louder-channel clips match the pre-check (main and ESC-50): 3 clips use the louder channel
+
+OVERALL: FAIL
+Quality checks FAILED: see results/02_audio/qc_report.txt. After investigating, rerun `pack --accept-qc "reason"` to continue anyway.
+
+$ suarahutan pack --partial
+packed fsc22 ref: (125, 128, 501)
+packed fsc22 sr32k: (100, 128, 501)
+packed fsc22 sr16k: (100, 128, 501)
+packed fsc22 sr8k: (100, 128, 501)
+packed fsc22 pcm8: (100, 128, 501)
+packed fsc22 mp3_128: (100, 128, 501)
+packed fsc22 mp3_64: (100, 128, 501)
+packed fsc22 mp3_32: (100, 128, 501)
+packed fsc22 opus_128: (100, 128, 501)
+packed fsc22 opus_64: (100, 128, 501)
+packed fsc22 opus_32: (100, 128, 501)
+packed fsc22 pcm8_bestgain: (100, 128, 501)
+packed fsc22 lp12k: (125, 128, 501)
+packed esc50 ref: (25, 128, 501)
+packed esc50 sr32k: (25, 128, 501)
+packed esc50 sr16k: (25, 128, 501)
+packed esc50 sr8k: (25, 128, 501)
+packed esc50 pcm8: (25, 128, 501)
+packed esc50 mp3_128: (25, 128, 501)
+packed esc50 mp3_64: (25, 128, 501)
+packed esc50 mp3_32: (25, 128, 501)
+packed esc50 opus_128: (25, 128, 501)
+packed esc50 opus_64: (25, 128, 501)
+packed esc50 opus_32: (25, 128, 501)
+Quality-check report, 2026-11-01T02:56:54
+clips: 150, clip-versions: 1625
+
+[PASS] finite values: 0 clip-versions not finite
+[PASS] alignment: lag within 2 samples (45 us), or lag-0 correlation within 0.02 of the peak (periodic sounds): 0 clip-versions shifted
+[INFO] lag of 1-2 samples (not corrected; far below the 10 ms frame step): {'opus_128': {-1: 1}, 'opus_32': {-2: 40, -1: 34}, 'opus_64': {-1: 1}}
+[INFO] 9 clip-versions peak at another lag with almost the same correlation (periodic sounds), by version {'opus_32': 4, 'opus_64': 3, 'opus_128': 2}
+[PASS] MP3 decoded length 220,500 samples: lengths {220500: 375}
+[PASS] Opus decoded length 240,000 samples at 48 kHz: lengths {240000: 375}
+[PASS] lp12k: energy above cutoff below -60 dB: max -106.0 dB, median -137.6 dB
+[PASS] sr16k: energy above cutoff below -60 dB: max -123.6 dB, median -142.3 dB
+[PASS] sr32k: energy above cutoff below -60 dB: max -139.4 dB, median -168.0 dB
+[PASS] sr8k: energy above cutoff below -60 dB: max -101.0 dB, median -122.5 dB
+[PASS] 8-bit noise near -48.2 dBFS: median -48.16 dBFS, 5-95% -48.18 to -48.14
+[INFO] mp3_128: 8 clips exceed full scale after decoding (kept, not clipped); median SDR 20.0 dB
+[INFO] mp3_64: 12 clips exceed full scale after decoding (kept, not clipped); median SDR 17.6 dB
+[INFO] mp3_32: 15 clips exceed full scale after decoding (kept, not clipped); median SDR 14.1 dB
+[INFO] opus_128: 10 clips exceed full scale after decoding (kept, not clipped); median SDR 23.2 dB
+[INFO] opus_64: 13 clips exceed full scale after decoding (kept, not clipped); median SDR 15.3 dB
+[INFO] opus_32: 18 clips exceed full scale after decoding (kept, not clipped); median SDR 7.0 dB
+[INFO] downmix rules: {'mean': 105, 'mono': 42, 'louder channel': 3}
+[PASS] louder-channel clips match the pre-check (main and ESC-50): 3 clips use the louder channel
+
+OVERALL: PASS
+[PASS] failed quality check stops packing: one clip's energy above the cutoff set to -20 dB: exit code 2, report FAIL True; restored: PASS True
+
+$ suarahutan clap --fake --partial
+CLAP: 59 chunk-versions to embed on cuda
+[2026-11-01T02:57:15] CLAP 20/59 (4 s)
+[2026-11-01T02:57:17] CLAP 40/59 (5 s)
+[2026-11-01T02:57:18] CLAP 59/59 (7 s)
+packed CLAP fsc22 ref: 100
+packed CLAP fsc22 sr32k: 100
+packed CLAP fsc22 sr16k: 100
+packed CLAP fsc22 sr8k: 100
+packed CLAP fsc22 pcm8: 100
+packed CLAP fsc22 mp3_128: 100
+packed CLAP fsc22 mp3_64: 100
+packed CLAP fsc22 mp3_32: 100
+packed CLAP fsc22 opus_128: 100
+packed CLAP fsc22 opus_64: 100
+packed CLAP fsc22 opus_32: 100
+packed CLAP fsc22 pcm8_bestgain: 100
+packed CLAP esc50 ref: 25
+packed CLAP esc50 sr32k: 25
+packed CLAP esc50 sr16k: 25
+packed CLAP esc50 sr8k: 25
+packed CLAP esc50 pcm8: 25
+packed CLAP esc50 mp3_128: 25
+packed CLAP esc50 mp3_64: 25
+packed CLAP esc50 mp3_32: 25
+packed CLAP esc50 opus_128: 25
+packed CLAP esc50 opus_64: 25
+packed CLAP esc50 opus_32: 25
+
+$ suarahutan clap-check --fake
+CLAP check, 2026-11-01T02:57:28, device cuda (stand-in model, test only)
+[PASS] shape, finite, unit length: shape (4, 512), norms 1.000000 to 1.000000
+[PASS] same input twice gives the same embedding: lowest cosine 1.00000000
+[PASS] alone or in a batch gives the same embedding: lowest cosine 1.00000000
+[PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 2.75e-03
+[INFO] package's int16 path on the same input: cosine to the clipped copy 1.000000, to the float path 0.997254
+[INFO] loudest decoded clip fsc22:16_11637 mp3_32: peak 1.581, 838 samples over full scale; the int16 path would move its embedding to cosine 0.992890
+[INFO] reference clips within full scale: float vs int16 path cosine 1.000000 at the lowest
+
+OVERALL: PASS
+[PASS] CLAP check (stand-in model): [PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 2.75e-03
+
+$ suarahutan clap-check
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/torch/functional.py:534: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at ../aten/src/ATen/native/TensorShape.cpp:3595.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Some weights of the model checkpoint at roberta-base were not used when initializing RobertaModel: ['lm_head.layer_norm.bias', 'lm_head.dense.bias', 'lm_head.bias', 'lm_head.layer_norm.weight', 'lm_head.dense.weight']
+- This IS expected if you are initializing RobertaModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing RobertaModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-base and are newly initialized: ['roberta.pooler.dense.bias', 'roberta.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Load the specified checkpoint /workspace/suarahutan/cache/630k-audioset-best.pt from users.
+Load Checkpoint...
+logit_scale_a 	 Loaded
+logit_scale_t 	 Loaded
+audio_branch.spectrogram_extractor.stft.conv_real.weight 	 Loaded
+audio_branch.spectrogram_extractor.stft.conv_imag.weight 	 Loaded
+audio_branch.logmel_extractor.melW 	 Loaded
+audio_branch.bn0.weight 	 Loaded
+audio_branch.bn0.bias 	 Loaded
+audio_branch.patch_embed.proj.weight 	 Loaded
+audio_branch.patch_embed.proj.bias 	 Loaded
+audio_branch.patch_embed.norm.weight 	 Loaded
+audio_branch.patch_embed.norm.bias 	 Loaded
+audio_branch.layers.0.blocks.0.norm1.weight 	 Loaded
+audio_branch.layers.0.blocks.0.norm1.bias 	 Loaded
+audio_branch.layers.0.blocks.0.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.0.blocks.0.attn.qkv.weight 	 Loaded
+audio_branch.layers.0.blocks.0.attn.qkv.bias 	 Loaded
+audio_branch.layers.0.blocks.0.attn.proj.weight 	 Loaded
+audio_branch.layers.0.blocks.0.attn.proj.bias 	 Loaded
+audio_branch.layers.0.blocks.0.norm2.weight 	 Loaded
+audio_branch.layers.0.blocks.0.norm2.bias 	 Loaded
+audio_branch.layers.0.blocks.0.mlp.fc1.weight 	 Loaded
+audio_branch.layers.0.blocks.0.mlp.fc1.bias 	 Loaded
+audio_branch.layers.0.blocks.0.mlp.fc2.weight 	 Loaded
+audio_branch.layers.0.blocks.0.mlp.fc2.bias 	 Loaded
+audio_branch.layers.0.blocks.1.norm1.weight 	 Loaded
+audio_branch.layers.0.blocks.1.norm1.bias 	 Loaded
+audio_branch.layers.0.blocks.1.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.0.blocks.1.attn.qkv.weight 	 Loaded
+audio_branch.layers.0.blocks.1.attn.qkv.bias 	 Loaded
+audio_branch.layers.0.blocks.1.attn.proj.weight 	 Loaded
+audio_branch.layers.0.blocks.1.attn.proj.bias 	 Loaded
+audio_branch.layers.0.blocks.1.norm2.weight 	 Loaded
+audio_branch.layers.0.blocks.1.norm2.bias 	 Loaded
+audio_branch.layers.0.blocks.1.mlp.fc1.weight 	 Loaded
+audio_branch.layers.0.blocks.1.mlp.fc1.bias 	 Loaded
+audio_branch.layers.0.blocks.1.mlp.fc2.weight 	 Loaded
+audio_branch.layers.0.blocks.1.mlp.fc2.bias 	 Loaded
+audio_branch.layers.0.downsample.reduction.weight 	 Loaded
+audio_branch.layers.0.downsample.norm.weight 	 Loaded
+audio_branch.layers.0.downsample.norm.bias 	 Loaded
+audio_branch.layers.1.blocks.0.norm1.weight 	 Loaded
+audio_branch.layers.1.blocks.0.norm1.bias 	 Loaded
+audio_branch.layers.1.blocks.0.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.1.blocks.0.attn.qkv.weight 	 Loaded
+audio_branch.layers.1.blocks.0.attn.qkv.bias 	 Loaded
+audio_branch.layers.1.blocks.0.attn.proj.weight 	 Loaded
+audio_branch.layers.1.blocks.0.attn.proj.bias 	 Loaded
+audio_branch.layers.1.blocks.0.norm2.weight 	 Loaded
+audio_branch.layers.1.blocks.0.norm2.bias 	 Loaded
+audio_branch.layers.1.blocks.0.mlp.fc1.weight 	 Loaded
+audio_branch.layers.1.blocks.0.mlp.fc1.bias 	 Loaded
+audio_branch.layers.1.blocks.0.mlp.fc2.weight 	 Loaded
+audio_branch.layers.1.blocks.0.mlp.fc2.bias 	 Loaded
+audio_branch.layers.1.blocks.1.norm1.weight 	 Loaded
+audio_branch.layers.1.blocks.1.norm1.bias 	 Loaded
+audio_branch.layers.1.blocks.1.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.1.blocks.1.attn.qkv.weight 	 Loaded
+audio_branch.layers.1.blocks.1.attn.qkv.bias 	 Loaded
+audio_branch.layers.1.blocks.1.attn.proj.weight 	 Loaded
+audio_branch.layers.1.blocks.1.attn.proj.bias 	 Loaded
+audio_branch.layers.1.blocks.1.norm2.weight 	 Loaded
+audio_branch.layers.1.blocks.1.norm2.bias 	 Loaded
+audio_branch.layers.1.blocks.1.mlp.fc1.weight 	 Loaded
+audio_branch.layers.1.blocks.1.mlp.fc1.bias 	 Loaded
+audio_branch.layers.1.blocks.1.mlp.fc2.weight 	 Loaded
+audio_branch.layers.1.blocks.1.mlp.fc2.bias 	 Loaded
+audio_branch.layers.1.downsample.reduction.weight 	 Loaded
+audio_branch.layers.1.downsample.norm.weight 	 Loaded
+audio_branch.layers.1.downsample.norm.bias 	 Loaded
+audio_branch.layers.2.blocks.0.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.0.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.0.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.0.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.0.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.0.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.0.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.0.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.0.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.0.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.0.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.0.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.0.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.blocks.1.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.1.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.1.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.1.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.1.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.1.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.1.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.1.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.1.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.1.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.1.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.1.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.1.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.blocks.2.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.2.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.2.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.2.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.2.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.2.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.2.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.2.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.2.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.2.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.2.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.2.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.2.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.blocks.3.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.3.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.3.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.3.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.3.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.3.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.3.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.3.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.3.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.3.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.3.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.3.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.3.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.blocks.4.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.4.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.4.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.4.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.4.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.4.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.4.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.4.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.4.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.4.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.4.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.4.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.4.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.blocks.5.norm1.weight 	 Loaded
+audio_branch.layers.2.blocks.5.norm1.bias 	 Loaded
+audio_branch.layers.2.blocks.5.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.2.blocks.5.attn.qkv.weight 	 Loaded
+audio_branch.layers.2.blocks.5.attn.qkv.bias 	 Loaded
+audio_branch.layers.2.blocks.5.attn.proj.weight 	 Loaded
+audio_branch.layers.2.blocks.5.attn.proj.bias 	 Loaded
+audio_branch.layers.2.blocks.5.norm2.weight 	 Loaded
+audio_branch.layers.2.blocks.5.norm2.bias 	 Loaded
+audio_branch.layers.2.blocks.5.mlp.fc1.weight 	 Loaded
+audio_branch.layers.2.blocks.5.mlp.fc1.bias 	 Loaded
+audio_branch.layers.2.blocks.5.mlp.fc2.weight 	 Loaded
+audio_branch.layers.2.blocks.5.mlp.fc2.bias 	 Loaded
+audio_branch.layers.2.downsample.reduction.weight 	 Loaded
+audio_branch.layers.2.downsample.norm.weight 	 Loaded
+audio_branch.layers.2.downsample.norm.bias 	 Loaded
+audio_branch.layers.3.blocks.0.norm1.weight 	 Loaded
+audio_branch.layers.3.blocks.0.norm1.bias 	 Loaded
+audio_branch.layers.3.blocks.0.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.3.blocks.0.attn.qkv.weight 	 Loaded
+audio_branch.layers.3.blocks.0.attn.qkv.bias 	 Loaded
+audio_branch.layers.3.blocks.0.attn.proj.weight 	 Loaded
+audio_branch.layers.3.blocks.0.attn.proj.bias 	 Loaded
+audio_branch.layers.3.blocks.0.norm2.weight 	 Loaded
+audio_branch.layers.3.blocks.0.norm2.bias 	 Loaded
+audio_branch.layers.3.blocks.0.mlp.fc1.weight 	 Loaded
+audio_branch.layers.3.blocks.0.mlp.fc1.bias 	 Loaded
+audio_branch.layers.3.blocks.0.mlp.fc2.weight 	 Loaded
+audio_branch.layers.3.blocks.0.mlp.fc2.bias 	 Loaded
+audio_branch.layers.3.blocks.1.norm1.weight 	 Loaded
+audio_branch.layers.3.blocks.1.norm1.bias 	 Loaded
+audio_branch.layers.3.blocks.1.attn.relative_position_bias_table 	 Loaded
+audio_branch.layers.3.blocks.1.attn.qkv.weight 	 Loaded
+audio_branch.layers.3.blocks.1.attn.qkv.bias 	 Loaded
+audio_branch.layers.3.blocks.1.attn.proj.weight 	 Loaded
+audio_branch.layers.3.blocks.1.attn.proj.bias 	 Loaded
+audio_branch.layers.3.blocks.1.norm2.weight 	 Loaded
+audio_branch.layers.3.blocks.1.norm2.bias 	 Loaded
+audio_branch.layers.3.blocks.1.mlp.fc1.weight 	 Loaded
+audio_branch.layers.3.blocks.1.mlp.fc1.bias 	 Loaded
+audio_branch.layers.3.blocks.1.mlp.fc2.weight 	 Loaded
+audio_branch.layers.3.blocks.1.mlp.fc2.bias 	 Loaded
+audio_branch.norm.weight 	 Loaded
+audio_branch.norm.bias 	 Loaded
+audio_branch.tscam_conv.weight 	 Loaded
+audio_branch.tscam_conv.bias 	 Loaded
+audio_branch.head.weight 	 Loaded
+audio_branch.head.bias 	 Loaded
+text_branch.embeddings.word_embeddings.weight 	 Loaded
+text_branch.embeddings.position_embeddings.weight 	 Loaded
+text_branch.embeddings.token_type_embeddings.weight 	 Loaded
+text_branch.embeddings.LayerNorm.weight 	 Loaded
+text_branch.embeddings.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.0.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.0.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.0.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.0.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.0.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.0.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.0.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.0.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.0.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.0.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.0.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.0.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.0.output.dense.weight 	 Loaded
+text_branch.encoder.layer.0.output.dense.bias 	 Loaded
+text_branch.encoder.layer.0.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.0.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.1.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.1.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.1.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.1.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.1.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.1.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.1.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.1.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.1.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.1.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.1.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.1.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.1.output.dense.weight 	 Loaded
+text_branch.encoder.layer.1.output.dense.bias 	 Loaded
+text_branch.encoder.layer.1.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.1.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.2.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.2.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.2.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.2.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.2.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.2.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.2.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.2.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.2.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.2.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.2.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.2.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.2.output.dense.weight 	 Loaded
+text_branch.encoder.layer.2.output.dense.bias 	 Loaded
+text_branch.encoder.layer.2.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.2.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.3.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.3.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.3.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.3.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.3.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.3.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.3.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.3.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.3.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.3.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.3.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.3.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.3.output.dense.weight 	 Loaded
+text_branch.encoder.layer.3.output.dense.bias 	 Loaded
+text_branch.encoder.layer.3.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.3.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.4.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.4.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.4.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.4.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.4.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.4.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.4.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.4.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.4.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.4.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.4.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.4.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.4.output.dense.weight 	 Loaded
+text_branch.encoder.layer.4.output.dense.bias 	 Loaded
+text_branch.encoder.layer.4.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.4.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.5.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.5.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.5.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.5.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.5.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.5.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.5.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.5.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.5.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.5.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.5.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.5.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.5.output.dense.weight 	 Loaded
+text_branch.encoder.layer.5.output.dense.bias 	 Loaded
+text_branch.encoder.layer.5.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.5.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.6.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.6.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.6.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.6.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.6.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.6.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.6.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.6.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.6.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.6.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.6.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.6.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.6.output.dense.weight 	 Loaded
+text_branch.encoder.layer.6.output.dense.bias 	 Loaded
+text_branch.encoder.layer.6.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.6.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.7.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.7.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.7.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.7.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.7.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.7.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.7.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.7.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.7.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.7.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.7.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.7.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.7.output.dense.weight 	 Loaded
+text_branch.encoder.layer.7.output.dense.bias 	 Loaded
+text_branch.encoder.layer.7.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.7.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.8.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.8.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.8.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.8.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.8.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.8.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.8.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.8.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.8.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.8.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.8.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.8.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.8.output.dense.weight 	 Loaded
+text_branch.encoder.layer.8.output.dense.bias 	 Loaded
+text_branch.encoder.layer.8.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.8.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.9.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.9.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.9.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.9.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.9.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.9.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.9.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.9.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.9.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.9.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.9.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.9.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.9.output.dense.weight 	 Loaded
+text_branch.encoder.layer.9.output.dense.bias 	 Loaded
+text_branch.encoder.layer.9.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.9.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.10.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.10.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.10.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.10.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.10.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.10.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.10.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.10.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.10.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.10.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.10.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.10.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.10.output.dense.weight 	 Loaded
+text_branch.encoder.layer.10.output.dense.bias 	 Loaded
+text_branch.encoder.layer.10.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.10.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.11.attention.self.query.weight 	 Loaded
+text_branch.encoder.layer.11.attention.self.query.bias 	 Loaded
+text_branch.encoder.layer.11.attention.self.key.weight 	 Loaded
+text_branch.encoder.layer.11.attention.self.key.bias 	 Loaded
+text_branch.encoder.layer.11.attention.self.value.weight 	 Loaded
+text_branch.encoder.layer.11.attention.self.value.bias 	 Loaded
+text_branch.encoder.layer.11.attention.output.dense.weight 	 Loaded
+text_branch.encoder.layer.11.attention.output.dense.bias 	 Loaded
+text_branch.encoder.layer.11.attention.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.11.attention.output.LayerNorm.bias 	 Loaded
+text_branch.encoder.layer.11.intermediate.dense.weight 	 Loaded
+text_branch.encoder.layer.11.intermediate.dense.bias 	 Loaded
+text_branch.encoder.layer.11.output.dense.weight 	 Loaded
+text_branch.encoder.layer.11.output.dense.bias 	 Loaded
+text_branch.encoder.layer.11.output.LayerNorm.weight 	 Loaded
+text_branch.encoder.layer.11.output.LayerNorm.bias 	 Loaded
+text_branch.pooler.dense.weight 	 Loaded
+text_branch.pooler.dense.bias 	 Loaded
+text_transform.sequential.0.weight 	 Loaded
+text_transform.sequential.0.bias 	 Loaded
+text_transform.sequential.3.weight 	 Loaded
+text_transform.sequential.3.bias 	 Loaded
+text_projection.0.weight 	 Loaded
+text_projection.0.bias 	 Loaded
+text_projection.2.weight 	 Loaded
+text_projection.2.bias 	 Loaded
+audio_transform.sequential.0.weight 	 Loaded
+audio_transform.sequential.0.bias 	 Loaded
+audio_transform.sequential.3.weight 	 Loaded
+audio_transform.sequential.3.bias 	 Loaded
+audio_projection.0.weight 	 Loaded
+audio_projection.0.bias 	 Loaded
+audio_projection.2.weight 	 Loaded
+audio_projection.2.bias 	 Loaded
+CLAP check, 2026-11-01T02:58:06, device cuda
+laion_clap 1.1.7, transformers 4.30.2, torch 2.5.1+cu121; checkpoint /workspace/suarahutan/cache/630k-audioset-best.pt (1864 MB, sha256 8053c9775516af2f4902e1e8281e356cc1bf7a85e8b761908170767b77c3f037)
+[PASS] shape, finite, unit length: shape (4, 512), norms 1.000000 to 1.000000
+[PASS] same input twice gives the same embedding: lowest cosine 1.00000000
+[PASS] alone or in a batch gives the same embedding: lowest cosine 1.00000000
+[PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 6.93e-03
+[INFO] package's int16 path on the same input: cosine to the clipped copy 1.000000, to the float path 0.993064
+[INFO] loudest decoded clip fsc22:16_11637 mp3_32: peak 1.581, 838 samples over full scale; the int16 path would move its embedding to cosine 0.965125
+[INFO] reference clips within full scale: float vs int16 path cosine 0.999035 at the lowest
+[INFO] zero-shot sanity check: 4 of 4 reference clips named correctly among 24 classes (chance: 0.2)
+
+OVERALL: PASS
+[PASS] CLAP check (real model): [PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 6.93e-03; [INFO] zero-shot sanity check: 4 of 4 reference clips named correctly among 24 classes (chance: 0.2)
+
+$ suarahutan neardup --top 20
+ rank   cosine          uid_a          uid_b       file_a       file_b        cls_a        cls_b             recording_a             recording_b                                source_a                                                           source_b   pair_type          reason decision note
+    1 0.999644  fsc22:7_10756  fsc22:7_10761  7_10756.wav  7_10761.wav  TreeFalling  TreeFalling src:tree-felli_07058031 src:wooden-cra_07022334                 tree-felli_07058031.wav                                            wooden-cra_07022334.wav fsc22-fsc22 CLAP similarity              
+    2 0.999531 fsc22:16_11644 fsc22:16_11648 16_11644.wav 16_11648.wav         Chop         Chop               fs:258039               fs:258038 258039__jagadamba__chopping-wood-02.wav                   258038__jagadamba__chopping-wood-02-2-reverb.wav fsc22-fsc22 CLAP similarity              
+    3 0.999222  fsc22:7_10758  fsc22:7_10774  7_10758.wav  7_10774.wav  TreeFalling  TreeFalling src:tree-felli_07058029      src:felli_07058029                 tree-felli_07058029.wav                                                 felli_07058029.wav fsc22-fsc22 CLAP similarity              
+    4 0.998449  fsc22:7_10757  fsc22:7_10758  7_10757.wav  7_10758.wav  TreeFalling  TreeFalling src:wooden-cra_07022332 src:tree-felli_07058029                 wooden-cra_07022332.wav                                            tree-felli_07058029.wav fsc22-fsc22 CLAP similarity              
+    5 0.997211  fsc22:7_10774  fsc22:7_10775  7_10774.wav  7_10775.wav  TreeFalling  TreeFalling      src:felli_07058029               fs:553193                      felli_07058029.wav                                                       553193_A.wav fsc22-fsc22 CLAP similarity              
+    6 0.997110  fsc22:7_10757  fsc22:7_10774  7_10757.wav  7_10774.wav  TreeFalling  TreeFalling src:wooden-cra_07022332      src:felli_07058029                 wooden-cra_07022332.wav                                                 felli_07058029.wav fsc22-fsc22 CLAP similarity              
+    7 0.995625  fsc22:7_10758  fsc22:7_10775  7_10758.wav  7_10775.wav  TreeFalling  TreeFalling src:tree-felli_07058029               fs:553193                 tree-felli_07058029.wav                                                       553193_A.wav fsc22-fsc22 CLAP similarity              
+    8 0.993184  fsc22:7_10752  fsc22:7_10761  7_10752.wav  7_10761.wav  TreeFalling  TreeFalling src:tree-felli_07054076 src:wooden-cra_07022334                 tree-felli_07054076.wav                                            wooden-cra_07022334.wav fsc22-fsc22 CLAP similarity              
+    9 0.992628  fsc22:7_10753  fsc22:7_10760  7_10753.wav  7_10760.wav  TreeFalling  TreeFalling src:tree-felli_07054077 src:tree-felli_07058030                 tree-felli_07054077.wav                                            tree-felli_07058030.wav fsc22-fsc22 CLAP similarity              
+   10 0.992198 fsc22:23_12320 fsc22:23_12321 23_12320.wav 23_12321.wav BirdChirping BirdChirping                    fs:8                fs:27418                                   8.wav 27418__ermine__061216-17-00-rampisham-rook-roost-mkh30-40 (1)7.wav fsc22-fsc22 CLAP similarity              
+[PASS] near-duplicate list includes the TreeFalling file-name pair: 54 pairs, by reason {'CLAP similarity': 54}
+
+$ suarahutan folds
+folds: main 1860 clips; 0 confirmed copies applied; ESC-50 used 443, primary 347
+           clips  recordings
+fold_main                   
+0            373         257
+1            371         259
+2            372         258
+3            373         258
+4            371         258
+
+$ suarahutan jobs
+kind
+cnn_cv       75
+cnn_final    11
+clap          1 
+total 87
+[PASS] job list: 87 jobs: {'cnn_cv': 75, 'cnn_final': 11, 'clap': 1}
+
+$ suarahutan cnn-check --device cuda --epochs 3
+CNN stop-and-restart check, 2026-11-01T02:58:38, device cuda (NVIDIA GeForce RTX 3090)
+job cnn_main_ref_s1_f0, 3 epochs, checkpoint after every epoch, each run in a new process
+[PASS] stop after epoch 1 leaves a checkpoint: exit code 1, 20 s
+[PASS] restart in a new process resumes from the checkpoint: exit code 0, epochs logged [1, 2, 3], 20 s
+[PASS] uninterrupted run: exit code 0, 20 s
+[PASS] logits saved as finite float32 for every test version: 13 versions
+[INFO] restarted against uninterrupted run: same predicted class for 100.0% of clip-versions, largest logit difference 0.116 (GPU kernels are not bit-repeatable)
+[INFO] training loss by epoch, restarted: [2.835, 0.1694, 0.0716], uninterrupted: [2.8347, 0.1709, 0.0719]
+[INFO] seconds per epoch (uninterrupted, one training alone): [1.1, 0.0, 0.0]
+
+OVERALL: PASS
+[PASS] CNN stopped after epoch 1 and restarted: exit code 1, 20 s; exit code 0, epochs logged [1, 2, 3], 20 s; exit code 0, 20 s; 13 versions
+
+$ suarahutan supervise --workers 2 (one worker killed after its first checkpoint)
+[2026-11-01T02:59:40] supervisor: 2 workers started
+Stage 3 status at 2026-11-01T02:59:45
+jobs: 5 | done 0 | running 0 | pending 5 | failed 0
+Stage 3 status at 2026-11-01T02:59:50
+jobs: 5 | done 0 | running 2 | pending 3 | failed 0
+  running cnn_main_ref_s1_f0: worker 1, epoch -/-, last seen 2026-11-01T02:59:47
+  running cnn_main_ref_s1_f1: worker 0, epoch -/-, last seen 2026-11-01T02:59:47
+Stage 3 status at 2026-11-01T02:59:55
+jobs: 5 | done 0 | running 2 | pending 3 | failed 0
+  running cnn_main_ref_s1_f0: worker 1, epoch -/-, last seen 2026-11-01T02:59:47
+  running cnn_main_ref_s1_f1: worker 0, epoch -/-, last seen 2026-11-01T02:59:47
+[test] killed worker process 141022 while it ran cnn_main_ref_s1_f0
+[2026-11-01T03:00:00] worker 1 ended (exit code -9) while holding cnn_main_ref_s1_f0; claim released, counted as a failure
+[2026-11-01T03:00:00] worker 1 exited with -9; restarting
+Stage 3 status at 2026-11-01T03:00:00
+jobs: 5 | done 0 | running 1 | pending 4 | failed 0
+  running cnn_main_ref_s1_f1: worker 0, epoch 1/2, last seen 2026-11-01T03:00:00
+  error cnn_main_ref_s1_f0 (1x): worker process ended with exit code -9 while running this job, without reaching its own error handling (killed, or a hard crash); last heartbeat 2026-11-01T02:59:59, epoch 2
+Stage 3 status at 2026-11-01T03:00:05
+jobs: 5 | done 2 | running 1 | pending 2 | failed 0
+CNN jobs: mean 7 s each; about 0 min left with 2 running at once
+  running cnn_main_sr16k_s1_f0: worker 0, epoch 1/2, last seen 2026-11-01T03:00:04
+  error cnn_main_ref_s1_f0 (1x): worker process ended with exit code -9 while running this job, without reaching its own error handling (killed, or a hard crash); last heartbeat 2026-11-01T02:59:59, epoch 2
+Stage 3 status at 2026-11-01T03:00:10
+jobs: 5 | done 4 | running 1 | pending 0 | failed 0
+CNN jobs: mean 4 s each; about 0 min left with 2 running at once
+  running cnn_final_ref_s1: worker 1, epoch -/-, last seen 2026-11-01T03:00:06
+  error cnn_main_ref_s1_f0 (1x): worker process ended with exit code -9 while running this job, without reaching its own error handling (killed, or a hard crash); last heartbeat 2026-11-01T02:59:59, epoch 2
+Stage 3 status at 2026-11-01T03:00:15
+jobs: 5 | done 4 | running 1 | pending 0 | failed 0
+CNN jobs: mean 4 s each; about 0 min left with 2 running at once
+  running cnn_final_ref_s1: worker 1, epoch -/-, last seen 2026-11-01T03:00:06
+  error cnn_main_ref_s1_f0 (1x): worker process ended with exit code -9 while running this job, without reaching its own error handling (killed, or a hard crash); last heartbeat 2026-11-01T02:59:59, epoch 2
+Stage 3 status at 2026-11-01T03:00:20
+jobs: 5 | done 5 | running 0 | pending 0 | failed 0
+CNN jobs: mean 5 s each; about 0 min left with 2 running at once
+  error cnn_main_ref_s1_f0 (1x): worker process ended with exit code -9 while running this job, without reaching its own error handling (killed, or a hard crash); last heartbeat 2026-11-01T02:59:59, epoch 2
+Stage 3 status at 2026-11-01T03:00:25
+jobs: 5 | done 5 | running 0 | pending 0 | failed 0
+CNN jobs: mean 5 s each; about 0 min left with 2 running at once
+  error cnn_main_ref_s1_f0 (1x): worker process ended with exit code -9 while running this job, without reaching its own error handling (killed, or a hard crash); last heartbeat 2026-11-01T02:59:59, epoch 2
+Stage 3 status at 2026-11-01T03:00:30
+jobs: 5 | done 5 | running 0 | pending 0 | failed 0
+CNN jobs: mean 5 s each; about 0 min left with 2 running at once
+  error cnn_main_ref_s1_f0 (1x): worker process ended with exit code -9 while running this job, without reaching its own error handling (killed, or a hard crash); last heartbeat 2026-11-01T02:59:59, epoch 2
+Stage 3 status at 2026-11-01T03:00:30
+jobs: 5 | done 5 | running 0 | pending 0 | failed 0
+CNN jobs: mean 5 s each; about 0 min left with 2 running at once
+  error cnn_main_ref_s1_f0 (1x): worker process ended with exit code -9 while running this job, without reaching its own error handling (killed, or a hard crash); last heartbeat 2026-11-01T02:59:59, epoch 2
+[2026-11-01T03:00:30] supervisor finished: queue finished
+collected 5 finished jobs
+[PASS] supervisor: 5/5 jobs done in 58 s
+[PASS] worker killed mid-job: cnn_main_ref_s1_f0: claim released, 1 failure recorded, resumed from its checkpoint True, epochs logged [1, 2]
+
+$ suarahutan status
+Stage 3 status at 2026-11-01T03:00:38
+jobs: 5 | done 5 | running 0 | pending 0 | failed 0
+CNN jobs: mean 5 s each; about 0 min left with 1 running at once
+  error cnn_main_ref_s1_f0 (1x): worker process ended with exit code -9 while running this job, without reaching its own error handling (killed, or a hard crash); last heartbeat 2026-11-01T02:59:59, epoch 2
+[PASS] collect: 936 FSC22 prediction rows; probabilities equal the job's float64 softmax to 12 significant digits True
+
+$ suarahutan bootstrap-selftest --out /workspace/suarahutan/dryrun/results/06_metrics
+       setting       group     delta  lo_bonferroni  hi_bonferroni       verdict
+          same      animal  0.000000       0.000000       0.000000    Acceptable
+          same environment  0.000000       0.000000       0.000000    Acceptable
+          same       human  0.000000       0.000000       0.000000    Acceptable
+          same         all  0.000000       0.000000       0.000000    Acceptable
+slightly_worse      animal -0.008377      -0.018520      -0.001634    Acceptable
+slightly_worse environment -0.003551      -0.010801       0.000000    Acceptable
+slightly_worse       human -0.008291      -0.016817      -0.002210    Acceptable
+slightly_worse         all -0.007131      -0.013193      -0.002619    Acceptable
+    much_worse      animal -0.261503      -0.324713      -0.203347 Too much loss
+    much_worse environment -0.310077      -0.381983      -0.244396 Too much loss
+    much_worse       human -0.321694      -0.369933      -0.275228 Too much loss
+    much_worse         all -0.301234      -0.339870      -0.265782 Too much loss
+PASS in 5 s
+[PASS] bootstrap self-test: PASS: 3 settings x 10000 draws over 1290 recordings in 5 s
+
+$ suarahutan clap-lr
+2178 main or ESC-50 clips have no CLAP embedding (use --partial only for tests)
+
+$ suarahutan clap-lr --jobs 32 --partial
+[Parallel(n_jobs=32)]: Using backend LokyBackend with 32 concurrent workers.
+WARNING: 2178 clips have no CLAP embedding; using the clips that have one (test only)
+[Parallel(n_jobs=32)]: Done   4 out of  55 | elapsed:   21.7s remaining:  4.6min
+[Parallel(n_jobs=32)]: Done  16 out of  55 | elapsed:   22.3s remaining:   54.5s
+[Parallel(n_jobs=32)]: Done  28 out of  55 | elapsed:   22.5s remaining:   21.7s
+[Parallel(n_jobs=32)]: Done  40 out of  55 | elapsed:   22.9s remaining:    8.6s
+[Parallel(n_jobs=32)]: Done  52 out of  55 | elapsed:   23.2s remaining:    1.3s
+[Parallel(n_jobs=32)]: Done  55 out of  55 | elapsed:   23.3s finished
+[Parallel(n_jobs=32)]: Using backend LokyBackend with 32 concurrent workers.
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+/workspace/suarahutan/env/venv/lib/python3.11/site-packages/sklearn/model_selection/_split.py:885: UserWarning: The groups parameter is ignored by StratifiedKFold
+  warnings.warn(
+[Parallel(n_jobs=32)]: Done   2 out of  20 | elapsed:    3.2s remaining:   28.4s
+[Parallel(n_jobs=32)]: Done   7 out of  20 | elapsed:    3.3s remaining:    6.1s
+[Parallel(n_jobs=32)]: Done  12 out of  20 | elapsed:    3.3s remaining:    2.2s
+[Parallel(n_jobs=32)]: Done  17 out of  20 | elapsed:    3.4s remaining:    0.6s
+[Parallel(n_jobs=32)]: Done  20 out of  20 | elapsed:    3.5s finished
+split_type  splits  macro_f1_mean  macro_f1_min  macro_f1_max  accuracy_mean  gap_random_minus_grouped
+   grouped      10       0.610080      0.546412      0.678751          0.615                  0.211867
+    random      10       0.821947      0.755404      0.867982          0.826                  0.211867
+
+$ suarahutan analyse --no-bootstrap
+coverage: 0 of 111 planned comparisons complete
+111 planned comparisons are incomplete, e.g.
+dataset model seed train_version test_version  expected  found  missing  duplicates  unexpected  complete
+  fsc22   cnn    1           ref          ref      1860     43     1817           0           0     False
+  fsc22   cnn    1           ref        sr32k      1860     43     1817           0           0     False
+  fsc22   cnn    1           ref        sr16k      1860     43     1817           0           0     False
+  fsc22   cnn    1           ref         sr8k      1860     43     1817           0           0     False
+  fsc22   cnn    1           ref         pcm8      1860     43     1817           0           0     False
+see results/06_metrics/coverage.csv
+[PASS] incomplete coverage stops Stage 4: exit codes [1, 1]; 111 of 111 planned comparisons incomplete in the test subset
+
+$ suarahutan analyse --partial
+coverage: 0 of 111 planned comparisons complete
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+/workspace/suarahutan/code/suarahutan/stats.py:26: RuntimeWarning: Mean of empty slice
+  out = {g: np.nanmean(f1[:, [classes.index(c) for c in cs if c in classes]], axis=1)
+
+$ suarahutan fragility --boot 200
+model       setting             property  spearman_rho  p_value  classes
+ clap       mp3_128 high-frequency share      0.800000 0.200000        4
+ clap       mp3_128       recorded level      0.600000 0.400000        4
+ clap        mp3_32 high-frequency share     -0.948683 0.051317        4
+ clap        mp3_32       recorded level      0.210819 0.789181        4
+ clap        mp3_64 high-frequency share      0.400000 0.600000        4
+ clap        mp3_64       recorded level      0.800000 0.200000        4
+ clap      opus_128 high-frequency share      0.400000 0.600000        4
+ clap      opus_128       recorded level      0.800000 0.200000        4
+ clap       opus_32 high-frequency share      0.400000 0.600000        4
+ clap       opus_32       recorded level      0.800000 0.200000        4
+ clap       opus_64 high-frequency share      0.400000 0.600000        4
+ clap       opus_64       recorded level      0.800000 0.200000        4
+ clap          pcm8 high-frequency share     -0.210819 0.789181        4
+ clap          pcm8       recorded level     -0.948683 0.051317        4
+ clap pcm8_bestgain high-frequency share      0.000000 1.000000        4
+ clap pcm8_bestgain       recorded level     -1.000000 0.000000        4
+ clap         sr16k high-frequency share     -0.800000 0.200000        4
+ clap         sr16k       recorded level      0.400000 0.600000        4
+ clap         sr32k high-frequency share      0.200000 0.800000        4
+ clap         sr32k       recorded level      0.400000 0.600000        4
+ clap          sr8k high-frequency share     -0.948683 0.051317        4
+ clap          sr8k       recorded level      0.632456 0.367544        4
+  cnn       mp3_128 high-frequency share     -0.632456 0.367544        4
+  cnn       mp3_128       recorded level      0.316228 0.683772        4
+  cnn        mp3_32 high-frequency share     -0.774597 0.225403        4
+  cnn        mp3_32       recorded level     -0.258199 0.741801        4
+  cnn        mp3_64 high-frequency share     -0.632456 0.367544        4
+  cnn        mp3_64       recorded level      0.316228 0.683772        4
+  cnn      opus_128 high-frequency share     -0.774597 0.225403        4
+  cnn      opus_128       recorded level     -0.258199 0.741801        4
+  cnn       opus_32 high-frequency share     -0.632456 0.367544        4
+  cnn       opus_32       recorded level      0.316228 0.683772        4
+  cnn       opus_64 high-frequency share     -0.774597 0.225403        4
+  cnn       opus_64       recorded level     -0.258199 0.741801        4
+  cnn          pcm8 high-frequency share     -0.210819 0.789181        4
+  cnn          pcm8       recorded level     -0.948683 0.051317        4
+  cnn pcm8_bestgain high-frequency share     -0.774597 0.225403        4
+  cnn pcm8_bestgain       recorded level     -0.258199 0.741801        4
+  cnn         sr16k high-frequency share     -0.774597 0.225403        4
+  cnn         sr16k       recorded level     -0.258199 0.741801        4
+  cnn         sr32k high-frequency share     -0.774597 0.225403        4
+  cnn         sr32k       recorded level     -0.258199 0.741801        4
+  cnn          sr8k high-frequency share      0.632456 0.367544        4
+  cnn          sr8k       recorded level     -0.948683 0.051317        4
+
+$ suarahutan figures
+[PASS] Stage 4 analysis: exit codes [0, 0, 0, 0]; missing: []
+
+Stage 0 test, 2026-11-01 03:02, 539 s
+[PASS] preprocess stopped and resumed: 1 chunk(s) done when stopped, 6/6 after resuming; 115 s
+[PASS] redone chunk is identical: main_020: arrays True, measures True
+[PASS] quality-check report: see results/02_audio/qc_report.txt
+[PASS] failed quality check stops packing: one clip's energy above the cutoff set to -20 dB: exit code 2, report FAIL True; restored: PASS True
+[PASS] CLAP check (stand-in model): [PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 2.75e-03
+[PASS] CLAP check (real model): [PASS] float path keeps audio above full scale: fsc22:1_10101 scaled so 10% of samples exceed +-1: 1 - cosine(float, clipped copy) = 6.93e-03; [INFO] zero-shot sanity check: 4 of 4 reference clips named correctly among 24 classes (chance: 0.2)
+[PASS] near-duplicate list includes the TreeFalling file-name pair: 54 pairs, by reason {'CLAP similarity': 54}
+[PASS] job list: 87 jobs: {'cnn_cv': 75, 'cnn_final': 11, 'clap': 1}
+[PASS] CNN stopped after epoch 1 and restarted: exit code 1, 20 s; exit code 0, epochs logged [1, 2, 3], 20 s; exit code 0, 20 s; 13 versions
+[PASS] supervisor: 5/5 jobs done in 58 s
+[PASS] worker killed mid-job: cnn_main_ref_s1_f0: claim released, 1 failure recorded, resumed from its checkpoint True, epochs logged [1, 2]
+[PASS] collect: 936 FSC22 prediction rows; probabilities equal the job's float64 softmax to 12 significant digits True
+[PASS] bootstrap self-test: PASS: 3 settings x 10000 draws over 1290 recordings in 5 s
+[PASS] incomplete coverage stops Stage 4: exit codes [1, 1]; 111 of 111 planned comparisons incomplete in the test subset
+[PASS] Stage 4 analysis: exit codes [0, 0, 0, 0]; missing: []

@@ -1,0 +1,5 @@
+# Adds what the band-exchange test and the laptop pipeline test need. CPU versions are enough.
+-r requirements.txt
+soxr==1.1.0
+torch==2.11.0
+torchvision==0.26.0

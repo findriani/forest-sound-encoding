@@ -1,0 +1,11 @@
+comparison,actual,predicted,clips
+"native model, native audio",Handsaw or Chainsaw,Handsaw or Chainsaw,145
+"native model, native audio",Handsaw or Chainsaw,other,5
+"native model, native audio",other,Handsaw or Chainsaw,6
+"native model, native audio",other,other,1868
+"12 kHz low-pass model, low-pass audio",Handsaw or Chainsaw,Handsaw or Chainsaw,132
+"12 kHz low-pass model, low-pass audio",Handsaw or Chainsaw,other,18
+"12 kHz low-pass model, low-pass audio",other,Handsaw or Chainsaw,9
+"12 kHz low-pass model, low-pass audio",other,other,1865
+"native model, low-pass audio (other 24 classes only)",other,Handsaw or Chainsaw,817
+"native model, low-pass audio (other 24 classes only)",other,other,1057

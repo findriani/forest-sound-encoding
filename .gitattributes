@@ -1,0 +1,6 @@
+# Keep every file byte for byte, so that the recorded checksums stay valid on every system
+* -text
+# Show the repository as Python on GitHub
+results/** linguist-generated
+logs/** linguist-generated
+artifacts/** linguist-generated

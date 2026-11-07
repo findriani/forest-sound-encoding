@@ -1,0 +1,10 @@
+./smoke.sh: line 18: bc: command not found
+n1 n=1 compile=0 wall_s= peak_mem_mb=2358
+./smoke.sh: line 18: bc: command not found
+n2 n=2 compile=0 wall_s= peak_mem_mb=5563
+./smoke.sh: line 18: bc: command not found
+n4 n=4 compile=0 wall_s= peak_mem_mb=11828
+./smoke.sh: line 18: bc: command not found
+n6 n=6 compile=0 wall_s= peak_mem_mb=16532
+./smoke.sh: line 18: bc: command not found
+c1 n=1 compile=1 wall_s= peak_mem_mb=790

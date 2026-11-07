@@ -1,0 +1,46 @@
+[2026-11-01T06:50:40] worker 2 started on cuda
+[2026-11-01T06:50:40] worker 2: start cnn_main_ref_s1_f3
+[2026-11-01T06:54:00] worker 2: done cnn_main_ref_s1_f3 in 200 s
+[2026-11-01T06:54:00] worker 2: start cnn_main_sr32k_s1_f2
+[2026-11-01T06:57:07] worker 2: done cnn_main_sr32k_s1_f2 in 187 s
+[2026-11-01T06:57:07] worker 2: start cnn_main_sr16k_s1_f1
+[2026-11-01T07:00:12] worker 2: done cnn_main_sr16k_s1_f1 in 184 s
+[2026-11-01T07:00:12] worker 2: start cnn_main_sr8k_s1_f0
+[2026-11-01T07:03:21] worker 2: done cnn_main_sr8k_s1_f0 in 189 s
+[2026-11-01T07:03:21] worker 2: start cnn_main_sr8k_s1_f4
+[2026-11-01T07:06:30] worker 2: done cnn_main_sr8k_s1_f4 in 189 s
+[2026-11-01T07:06:30] worker 2: start cnn_main_pcm8_s1_f0
+[2026-11-01T07:09:37] worker 2: done cnn_main_pcm8_s1_f0 in 186 s
+[2026-11-01T07:09:37] worker 2: start cnn_main_mp3_128_s1_f2
+[2026-11-01T07:12:38] worker 2: done cnn_main_mp3_128_s1_f2 in 181 s
+[2026-11-01T07:12:38] worker 2: start cnn_main_mp3_64_s1_f0
+[2026-11-01T07:15:40] worker 2: done cnn_main_mp3_64_s1_f0 in 182 s
+[2026-11-01T07:15:40] worker 2: start cnn_main_mp3_64_s1_f4
+[2026-11-01T07:18:41] worker 2: done cnn_main_mp3_64_s1_f4 in 180 s
+[2026-11-01T07:18:41] worker 2: start cnn_main_mp3_32_s1_f1
+[2026-11-01T07:21:42] worker 2: done cnn_main_mp3_32_s1_f1 in 181 s
+[2026-11-01T07:21:42] worker 2: start cnn_main_opus_128_s1_f0
+[2026-11-01T07:24:43] worker 2: done cnn_main_opus_128_s1_f0 in 182 s
+[2026-11-01T07:24:43] worker 2: start cnn_main_opus_128_s1_f4
+[2026-11-01T07:27:43] worker 2: done cnn_main_opus_128_s1_f4 in 179 s
+[2026-11-01T07:27:43] worker 2: start cnn_main_opus_64_s1_f3
+[2026-11-01T07:30:45] worker 2: done cnn_main_opus_64_s1_f3 in 182 s
+[2026-11-01T07:30:45] worker 2: start cnn_main_opus_32_s1_f2
+[2026-11-01T07:33:46] worker 2: done cnn_main_opus_32_s1_f2 in 182 s
+[2026-11-01T07:33:46] worker 2: start cnn_audit_ref_s1_f1
+[2026-11-01T07:37:01] worker 2: done cnn_audit_ref_s1_f1 in 194 s
+[2026-11-01T07:37:01] worker 2: start cnn_audit_lp12k_s1_f0
+[2026-11-01T07:40:10] worker 2: done cnn_audit_lp12k_s1_f0 in 189 s
+[2026-11-01T07:40:10] worker 2: start cnn_audit_lp12k_s1_f4
+[2026-11-01T07:43:25] worker 2: done cnn_audit_lp12k_s1_f4 in 195 s
+[2026-11-01T07:43:26] worker 2: start cnn_main_ref_s2_f3
+[2026-11-01T07:46:15] worker 2: done cnn_main_ref_s2_f3 in 169 s
+[2026-11-01T07:46:15] worker 2: start cnn_main_ref_s3_f2
+[2026-11-01T07:49:16] worker 2: done cnn_main_ref_s3_f2 in 181 s
+[2026-11-01T07:49:16] worker 2: start cnn_final_sr32k_s1
+[2026-11-01T07:52:13] worker 2: done cnn_final_sr32k_s1 in 176 s
+[2026-11-01T07:52:13] worker 2: start cnn_final_mp3_64_s1
+[2026-11-01T07:54:00] worker 2: done cnn_final_mp3_64_s1 in 107 s
+[2026-11-01T07:54:00] worker 2: start cnn_final_opus_64_s1
+[2026-11-01T07:56:09] worker 2: done cnn_final_opus_64_s1 in 128 s
+[2026-11-01T07:56:09] worker 2: no jobs left

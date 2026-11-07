@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. Please cite the paper as well when it is available."
+title: "Evaluating audio encoding settings for low-cost forest sound classification: code, data and results"
+type: software
+version: 1.0.0
+date-released: 2026-11-07
+license: MIT
+repository-code: "https://github.com/findriani/forest-sound-encoding"
+authors:
+  - family-names: Indriani
+    given-names: Fatma
+    affiliation: "Lambung Mangkurat University"
+    email: f.indriani@ulm.ac.id
+  - family-names: Faisal
+    given-names: Mohammad Reza
+    affiliation: "Lambung Mangkurat University"
+  - family-names: Mazdadi
+    given-names: Muhammad Itqan
+    affiliation: "Lambung Mangkurat University"
+  - family-names: Mahmudah
+    given-names: Kunti Robiatul
+    affiliation: "Universitas Ahmad Dahlan"
+  - family-names: Delimayanti
+    given-names: Mera Kartika
+    affiliation: "Politeknik Negeri Jakarta"
+keywords:
+  - acoustic monitoring
+  - audio compression
+  - forest sound classification
+  - CLAP
+  - data leakage

@@ -1,0 +1,6 @@
+Follow-up of 43 clip-versions failing the alignment check
+sub-frame waveform lag (spectrogram aligned): 28
+low-frequency phase only (gone after 50 Hz high-pass): 13
+SHIFT IN SPECTROGRAM: 2
+largest waveform lag: 174 samples (3.9 ms); spectrogram frame step: 441 samples (10 ms)
+log-mel frame lag: {0: 41, -1: 1, 1: 1}

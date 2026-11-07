@@ -1,0 +1,30 @@
+{
+ "job_id": "cnn_main_opus_32_s1_f4",
+ "best_epoch": 60,
+ "best_val_macro_f1": 0.686858215125476,
+ "epochs_run": 60,
+ "epochs_planned": 60,
+ "n_train": 1187,
+ "n_val": 300,
+ "n_test": 373,
+ "test_versions": [
+  "ref",
+  "sr32k",
+  "sr16k",
+  "sr8k",
+  "pcm8",
+  "mp3_128",
+  "mp3_64",
+  "mp3_32",
+  "opus_128",
+  "opus_64",
+  "opus_32",
+  "pcm8_bestgain",
+  "lp12k"
+ ],
+ "test_ref_accuracy": 0.5898123324396782,
+ "seconds": 180.92426991462708,
+ "finished": "2026-11-01T07:33:55",
+ "device": "cuda",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}
