@@ -37,7 +37,7 @@ The script installs Python 3.11, PyTorch, CLAP, scikit-learn and ffmpeg, and dow
 
 ### 2. Add FSC22 and our decisions
 
-Put `FSC22.zip` in `$SH_ROOT/raw/`. Then copy the pre-check results, the clip list and the frozen data splits into the working folder:
+Download `FSC22.zip` as described in [`data/README.md`](../data/README.md) and put it in `$SH_ROOT/raw/`. We sent it from a laptop with `code/upload_fsc22.sh`. That script accepts only the exact zip that we used, so if your download is packaged differently, use `scp` or a similar tool. Then copy the pre-check results, the clip list and the frozen data splits into the working folder:
 
 ```bash
 mkdir -p "$SH_ROOT/results"

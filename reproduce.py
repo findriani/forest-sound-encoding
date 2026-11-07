@@ -26,6 +26,7 @@ PRED = RESULTS / "05_predictions"
 
 RELEASE_URL = "https://github.com/findriani/forest-sound-encoding/releases/download/v1.0.0"
 ESC50_URL = "https://github.com/karolpiczak/ESC-50/archive/refs/heads/master.zip"
+FSC22_PAGE = "https://www.kaggle.com/datasets/irmiot22/fsc22-dataset"
 
 # Numbers count as the same if they differ by less than this. It only absorbs rounding in the last digits.
 TOLERANCE = 1e-9
@@ -345,16 +346,16 @@ def cmd_get_extras(args):
 def cmd_get_data(args):
     title("Getting the source audio")
     fsc22, esc50 = DATA / "FSC22.zip", DATA / "ESC-50" / "ESC-50-master.zip"
+    if not fsc22.is_file():
+        if not args.source:
+            raise SystemExit("FSC22 needs one manual step, because the download needs a free Kaggle account.\n"
+                             f"  1. Download the zip from {FSC22_PAGE}\n"
+                             f"  2. Rename it to FSC22.zip and put it in {DATA}\n"
+                             "  3. Run this command again\n"
+                             "See data/README.md for details.")
+        shutil.copy2(Path(args.source) / "FSC22.zip", fsc22)
     if not esc50.is_file():
         fetch(ESC50_URL, esc50)
-    if not fsc22.is_file():
-        if args.source:
-            shutil.copy2(Path(args.source) / "FSC22.zip", fsc22)
-        else:
-            try:
-                fetch(f"{RELEASE_URL}/FSC22.zip", fsc22)
-            except OSError as e:
-                raise SystemExit(f"Could not download FSC22.zip ({e}). See data/README.md for other ways to get it.")
     prepare_workspace()
     run_pipeline("verify", str(fsc22), str(esc50))
     say((OUT_RESULTS / "01_meta" / "source_verify.txt").read_text(encoding="utf-8"))
@@ -392,7 +393,8 @@ def main():
     s = sub.add_parser("get-extras", help="download the large extra files from the GitHub release")
     s.add_argument("--from", dest="source", help="use a local folder that holds the archives")
     s.set_defaults(fn=cmd_get_extras)
-    s = sub.add_parser("get-data", help="download the source audio and check every file")
+    s = sub.add_parser("get-data", help="download ESC-50, then check every audio file of both datasets "
+                                        "(FSC22 needs a manual download from Kaggle first)")
     s.add_argument("--from", dest="source", help="use a local folder that holds FSC22.zip")
     s.set_defaults(fn=cmd_get_data)
     s = sub.add_parser("pipeline", help="run any pipeline command with the paths of this repository")

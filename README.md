@@ -4,8 +4,6 @@ This repository holds the code, data and experiment results behind the paper of 
 
 **Authors:** Fatma Indriani, Mohammad Reza Faisal, Muhammad Itqan Mazdadi, Kunti Robiatul Mahmudah and Mera Kartika Delimayanti
 
-**Paper:** in preparation. We will add a link here when it is published.
-
 ## The question
 
 Recorders placed in a forest can listen day and night for animals, weather and human activity such as illegal logging. The problem is that sound files are large. At a common setting (44.1 kHz, 16-bit, mono), one recorder writes about 318 MB per hour and fills a 32 GB memory card in about four days. Someone then has to walk into the forest to change the card.
@@ -142,13 +140,15 @@ Each main folder has its own guide. The best place to start with the results is 
 
 | Data | Where to find it | Licence |
 |---|---|---|
-| FSC22 audio, 1.3 GB | `python reproduce.py get-data`, or see [`data/README.md`](data/README.md) | CC BY 4.0 |
+| FSC22 audio, 1.3 GB | Download from [Kaggle](https://www.kaggle.com/datasets/irmiot22/fsc22-dataset), then check it with `python reproduce.py get-data`. See [`data/README.md`](data/README.md) | CC BY-NC-SA 4.0 |
 | ESC-50 audio, 0.6 GB | `python reproduce.py get-data` | CC BY-NC 3.0 |
 | Splits, near-duplicate decisions, clip lists | `results/01_meta/` | CC BY 4.0 |
-| CLAP embeddings, 27,193 clip versions | `artifacts/emb/` | CC BY 4.0, ESC-50 parts CC BY-NC 3.0 |
-| Every prediction, with all class probabilities | `results/05_predictions/` | CC BY 4.0, ESC-50 parts CC BY-NC 3.0 |
-| Five reference CNN models and their test inputs | GitHub release, `python reproduce.py get-extras` | CC BY 4.0 |
-| Earlier versions of results that were redone | GitHub release, `python reproduce.py get-extras` | CC BY 4.0, ESC-50 parts CC BY-NC 3.0 |
+| CLAP embeddings, 27,193 clip versions | `artifacts/emb/` | CC BY-NC-SA 4.0, ESC-50 parts CC BY-NC 3.0 |
+| Every prediction, with all class probabilities | `results/05_predictions/` | CC BY-NC-SA 4.0, ESC-50 parts CC BY-NC 3.0 |
+| Five reference CNN models and their test inputs | GitHub release, `python reproduce.py get-extras` | CC BY-NC-SA 4.0 |
+| Earlier versions of results that were redone | GitHub release, `python reproduce.py get-extras` | Same as the current file of that kind |
+
+These licences come from Creative Commons. All of them let you reuse the files if you give credit. NC means non-commercial use only, and SA means that you share your adapted versions under the same licence.
 
 Git does not hold the other 81 CNN models, the spectrograms of the other settings or the reduced audio files. The Level 3 pipeline makes them again.
 
@@ -174,7 +174,7 @@ Please cite the paper when it is available. Until then, you can cite this reposi
 
 ## Licence
 
-The code is under the [MIT licence](LICENSE). Our results are under CC BY 4.0, and files derived from ESC-50 follow its non-commercial licence. [`LICENSE-DATA.md`](LICENSE-DATA.md) gives the details.
+The code is under the [MIT licence](LICENSE). Our summary results, such as scores, verdicts, tables and figures, are under CC BY 4.0. Files made directly from the audio, such as embeddings and predictions, follow the licence of their dataset, so they are for non-commercial use. [`LICENSE-DATA.md`](LICENSE-DATA.md) gives the details.
 
 ## Funding and contact
 
