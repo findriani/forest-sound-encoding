@@ -43,7 +43,7 @@ STATISTICS_FILES = ["06_metrics/" + n for n in (
     "03_audit/shortcut_cnn_confusion.csv", "03_audit/shortcut_cnn_summary.csv", "08_esc50/esc50_13class_metrics.csv",
     "07_fragility/class_correlations.csv", "07_fragility/class_level.csv", "07_fragility/clip_level_coefficients.csv",
     "07_fragility/clip_level_data.csv", "07_fragility/clip_level_penalty_check.csv"]
-# Tables 3 and 5 of the paper, each made from saved results by one short script
+# Result files behind Table 3 and Figure 4 of the paper, each made from saved results by one short script
 TABLE_SCRIPTS = {"code/storage_decision_table.py": "06_metrics/storage_decision_table.csv",
                  "code/group_confusion.py": "06_metrics/group_confusion.csv"}
 STATISTICS_FILES += list(TABLE_SCRIPTS.values())
@@ -141,6 +141,7 @@ def check_script_record():
     places = {p.name: p for folder in ("code/suarahutan", "code/tests", "precheck") for p in (REPO / folder).glob("*.py")}
     places["papermanuscript/redraw_manuscript_figures.py"] = REPO / "papermanuscript" / "redraw_manuscript_figures.py"
     places.update({name: REPO / name for name in TABLE_SCRIPTS})
+    places["papermanuscript/draw_group_confusion.py"] = REPO / "papermanuscript" / "draw_group_confusion.py"
     with open(RESULTS / "INDEX.csv", encoding="utf-8", newline="") as f:
         rows = [r for r in csv.DictReader(f) if r["script"] in places and r["script_sha256"]]
     same, line_endings, later = set(), set(), set()
@@ -184,8 +185,8 @@ def script_in_workspace(name):
 
 
 def make_result_tables():
-    """Make the files behind Tables 3 and 5 again in reproduced/."""
-    # Table 5 reads predictions. If the workspace has no plain files, give it the compressed ones.
+    """Make the files behind Table 3 and Figure 4 again in reproduced/."""
+    # Figure 4 rests on predictions. If the workspace has no plain files, give it the compressed ones.
     for name in ("predictions_fsc22_clap.csv", "predictions_fsc22_cnn.csv"):
         target = OUT_RESULTS / "05_predictions" / name
         if not target.exists():
@@ -208,13 +209,17 @@ def cmd_tables(_=None):
     say("The rebuilt tables are identical to papermanuscript/tables_generated.md.")
     make_result_tables()
     if compare_files(list(TABLE_SCRIPTS.values()), OUT_RESULTS):
-        raise SystemExit("The rebuilt values of Table 3 or Table 5 differ")
+        raise SystemExit("The rebuilt values of Table 3 or Figure 4 differ")
 
 
 def cmd_figures(_=None):
     title("Redrawing the figures of the paper")
     prepare_workspace()
     script = script_in_workspace("redraw_manuscript_figures.py")
+    subprocess.run([sys.executable, str(script)], env=env(), cwd=REPO, check=True)
+    # Figure 4 has its own script, which takes its style from the script above
+    (OUT_RESULTS / "figures" / "fig_group_confusion.csv").unlink(missing_ok=True)
+    script = script_in_workspace("draw_group_confusion.py")
     subprocess.run([sys.executable, str(script)], env=env(), cwd=REPO, check=True)
     names = sorted(p.name for p in (RESULTS / "figures").glob("*.csv") if p.name != "fig2_change_vs_storage.csv")
     failed = compare_files(["figures/" + n for n in names], OUT_RESULTS)

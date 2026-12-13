@@ -407,7 +407,7 @@ On the laptop (i5-8265U, one process), preparing all 11 versions of one clip tak
 
 ### 4.10 Sound-group confusion (12 December 2026)
 
-`06_metrics/group_confusion.csv`, written by `code/group_confusion.py` from the saved predictions for Table 5 of the paper. No model was run. Scenario A, CNN seed 1. At 32 kHz the CNN assigned 32.0% of environmental and 18.6% of human-activity clips to animal classes (19.3% and 6.0% at reference). At 8-bit it assigned 29.4% of animal and 25.2% of human-activity clips to environmental classes (5.6% and 2.4%). CLAP's group counts at 32 kHz equal its reference counts; at 8-bit 12.1% of animal clips went to environmental classes (4.0%). Descriptive only; not part of the verdicts.
+`06_metrics/group_confusion.csv`, written by `code/group_confusion.py` from the saved predictions for Figure 4 of the paper (Table 5 in release v1.0.1), drawn by `papermanuscript/draw_group_confusion.py`. The recording-level figure is now Figure 5. No model was run. Scenario A, CNN seed 1. At 32 kHz the CNN assigned 32.0% of environmental and 18.6% of human-activity clips to animal classes (19.3% and 6.0% at reference). At 8-bit it assigned 29.4% of animal and 25.2% of human-activity clips to environmental classes (5.6% and 2.4%). CLAP's group counts at 32 kHz equal its reference counts; at 8-bit 12.1% of animal clips went to environmental classes (4.0%). Descriptive only; not part of the verdicts.
 
 ### 4.11 Storage decision table (13 December 2026)
 

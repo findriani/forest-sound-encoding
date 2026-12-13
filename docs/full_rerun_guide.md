@@ -107,7 +107,7 @@ code/run.sh cmd figures
 code/run.sh cmd cnn-diagnostic
 ```
 
-Then make the files behind Tables 3 and 5:
+Then make the files behind Table 3 and Figure 4:
 
 ```bash
 SH_RESULTS="$SH_ROOT/results" python code/storage_decision_table.py

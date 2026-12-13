@@ -116,8 +116,8 @@ The folder `results/figures/` holds each figure as an image together with a CSV 
 | Figure 2, worst sound group per setting | `results/figures/fig2_worst_group.png` |
 | Figure 3, all verdicts | `results/figures/fig3_verdicts.png`, from `results/06_metrics/verdicts.csv` |
 | Table 4, band-exchange test | `results/03_audit/cnn_band_diagnostic_conditions.csv` |
-| Table 5, sound-group confusion | `results/06_metrics/group_confusion.csv`, from `code/group_confusion.py` |
-| Figure 4, effect of recording level | `results/figures/fig4_level_quartiles.png` |
+| Figure 4, sound-group confusion matrices | `results/figures/fig_group_confusion.png`, from `results/06_metrics/group_confusion.csv` (`code/group_confusion.py`, then `papermanuscript/draw_group_confusion.py`) |
+| Figure 5, effect of recording level | `results/figures/fig4_level_quartiles.png` (the file name keeps an earlier figure number) |
 | Supplementary figures and tables | [`papermanuscript/supplementary_material.md`](papermanuscript/supplementary_material.md) |
 | Any other number | [`docs/paper_to_files.md`](docs/paper_to_files.md) lists the file behind each statement |
 

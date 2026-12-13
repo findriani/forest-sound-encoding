@@ -1,4 +1,4 @@
-"""Sound-group confusion (animal, environment, human) from the saved out-of-fold predictions (Table 5).
+"""Sound-group confusion (animal, environment, human) from the saved out-of-fold predictions (Figure 4).
 
 No model is run or refitted: each predicted class is mapped to its sound group and counted against
 the group of the true class. CNN rows use seed 1, as the verdicts do. Scenario A, plus the reference
