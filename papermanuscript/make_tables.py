@@ -128,8 +128,9 @@ if __name__ == "__main__":
         "Table 1 (closest studies) is written by hand in manuscript.md. Tables S1 to S3 are printed in "
         "supplementary_material.md.",
         "## Table 2. Dataset by sound group\n\n" + table1(),
-        "## Table 3. Measured storage requirements for the reference audio and ten recording settings "
-        "(mean file size of the 1,860 five-second clips scaled to one hour; baseline: FLAC reference)\n\n" + table2(),
+        "## Table 3. Storage decision table, storage columns (mean file size of the 1,860 five-second clips scaled "
+        "to one hour; baseline: FLAC reference; the verdict columns are in "
+        "../results/06_metrics/storage_decision_table.csv)\n\n" + table2(),
         "## Verdicts per sound group behind Figure 3 (not printed in the manuscript; animal, environmental, "
         "human activity): ✓ acceptable, ○ not established, ✗ too much loss\n\n" + table3(),
         "## Table 4. Band-exchange test at 32 kHz (seed-1 reference CNN, five folds, 1,860 clips)\n\n"

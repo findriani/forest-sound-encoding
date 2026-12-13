@@ -46,6 +46,8 @@ Package `suarahutan` implements `../docs/Compute_Workflow.md`. Run every command
 | 4 | `cnn-diagnostic` (needs `work/feat/logmel_fsc22_ref` and `_sr32k`, and `work/runs/cnn_main_ref_s1_f*/weights_fp16.pt`) | `results/03_audit/cnn_band_diagnostic*`: reference against 32 kHz features per mel band, before and after each fold's normalisation, and the seed-1 reference models' scores when only the bands above 15 kHz are exchanged |
 | 4 | `bootstrap-selftest` | bootstrap check on fake predictions |
 
+Two short scripts outside the package make the files behind Tables 3 and 5 from saved results: `storage_decision_table.py` and `group_confusion.py`. `python reproduce.py tables` runs both.
+
 ## Stopping and resuming
 
 Every command can be stopped and run again. Done units are skipped:

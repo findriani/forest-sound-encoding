@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this repository, please cite it as below. Please cite the paper as well when it is available."
 title: "Code, data and results for evaluating audio encoding settings for low-cost forest sound classification"
 type: software
-version: 1.0.0
-date-released: 2026-11-07
+version: 1.0.1
+date-released: 2026-12-13
 license: MIT
 repository-code: "https://github.com/findriani/forest-sound-encoding"
 authors:

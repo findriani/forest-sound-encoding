@@ -107,6 +107,13 @@ code/run.sh cmd figures
 code/run.sh cmd cnn-diagnostic
 ```
 
+Then make the files behind Tables 3 and 5:
+
+```bash
+SH_RESULTS="$SH_ROOT/results" python code/storage_decision_table.py
+SH_RESULTS="$SH_ROOT/results" python code/group_confusion.py
+```
+
 ### 7. Compare with our results
 
 Copy `$SH_ROOT/results` to a machine with this repository, if needed. Then run:

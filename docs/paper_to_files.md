@@ -9,6 +9,8 @@ Each row links a statement in the paper to the file that holds the number. All p
 | Sample-rate rule: sensitivity 0.900, specificity 0.994, balanced accuracy 0.947 (combined Handsaw and Chainsaw group) | `00_precheck/shortcut_rule_metrics.csv` |
 | 100 pairs checked; 21 kept (7 shared audio, 3 suspected same session, 11 waveform flag only; 17 FSC22-FSC22, 4 FSC22-ESC-50); 1,274 recording groups; 10 ESC-50 clips from 3 source recordings removed | `01_meta/near_dup_final.txt`, `near_dup_final.csv`; `RESULTS_NOTES.md` 4.2 |
 | Table 3, Figures 2 and 3 (measured storage, FLAC baseline); in the text: uncompressed 317.5 MB per hour, Opus 128 nominal 57.6 MB per hour (81.9% less), days on a 32 GB card (4, 9 for FLAC, 23); FLAC 144.5 MB per hour (54.5% less than uncompressed); Opus 128 measured 58.4 MB per hour (59.6% less than FLAC); 8-bit WAV 158.8 MB per hour (109.9% of FLAC) | `02_audio/storage.csv` |
+| Table 3, the sound groups that passed for each setting, classifier and scenario | `06_metrics/storage_decision_table.csv`, from `06_metrics/verdicts.csv` and `02_audio/storage.csv` |
+| Table 5 and the group confusion shares in the text (reference, 32 kHz and 8-bit; Scenario A; CNN seed 1 and CLAP) | `06_metrics/group_confusion.csv`, from `05_predictions/` |
 | Software versions (ffmpeg 8.1, soxr 1.1.0, PyTorch 2.5.1, laion_clap 1.1.7, scikit-learn 1.8.0) | `01_meta/software_versions_1b3299541d2f.txt` (cloud machine), `software_versions_DESKTOP-FQ00KQG.txt` (laptop) |
 | CNN and CLAP settings (bands, window, optimiser, epochs, C grid) | `code/suarahutan/config.py`, `cnn.py`, `clap_lr.py`; protocol 5.4 |
 | 100,000 bootstrap resamples, 12 families, Bonferroni 0.5/99.5 percentiles | `code/suarahutan/config.py`, `stats.py`; protocol 5.6 |

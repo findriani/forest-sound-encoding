@@ -11,7 +11,7 @@ Table 1 (closest studies) is written by hand in manuscript.md. Tables S1 to S3 a
 | Human activity | Chop, Clapping, Firework, Footsteps, Generator, Gunshot, Helicopter, Speaking, TreeFalling, VehicleEngine, Whistling | 889 | 741 |
 | Total | 24 classes | 1,860 | 1,290 |
 
-## Table 3. Measured storage requirements for the reference audio and ten recording settings (mean file size of the 1,860 five-second clips scaled to one hour; baseline: FLAC reference)
+## Table 3. Storage decision table, storage columns (mean file size of the 1,860 five-second clips scaled to one hour; baseline: FLAC reference; the verdict columns are in ../results/06_metrics/storage_decision_table.csv)
 
 | Setting | File format | Storage, MB per hour | Size relative to reference |
 |---|---|---:|---:|

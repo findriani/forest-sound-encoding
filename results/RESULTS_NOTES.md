@@ -404,3 +404,11 @@ On the laptop (i5-8265U, one process), preparing all 11 versions of one clip tak
 - `cnn-diagnostic`: 9 minutes on the CPU for five models, 1,860 clips and four feature conditions.
 - `fragility`: 59 minutes, almost all in the recording bootstrap of the clip-level models (20 model and setting combinations, each refitted 2,000 times on 1,223 or 1,574 clips). `../docs/Compute_Workflow.md` expected minutes.
 - `figures`: 10 seconds.
+
+### 4.10 Sound-group confusion (12 December 2026)
+
+`06_metrics/group_confusion.csv`, written by `code/group_confusion.py` from the saved predictions for Table 5 of the paper. No model was run. Scenario A, CNN seed 1. At 32 kHz the CNN assigned 32.0% of environmental and 18.6% of human-activity clips to animal classes (19.3% and 6.0% at reference). At 8-bit it assigned 29.4% of animal and 25.2% of human-activity clips to environmental classes (5.6% and 2.4%). CLAP's group counts at 32 kHz equal its reference counts; at 8-bit 12.1% of animal clips went to environmental classes (4.0%). Descriptive only; not part of the verdicts.
+
+### 4.11 Storage decision table (13 December 2026)
+
+`code/storage_decision_table.py` joins `02_audio/storage.csv` with `06_metrics/verdicts.csv` into `06_metrics/storage_decision_table.csv` (no model run). It is Table 3 of the paper. Each verdict cell lists the sound groups marked Acceptable; the best-case-gain setting is left out because a recorder cannot use it.

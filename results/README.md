@@ -25,6 +25,8 @@ The main results are in three files:
 - `06_metrics/verdicts_combined.csv` gives the verdict for all three sound groups together.
 - `02_audio/storage.csv` gives the storage that each setting needs.
 
+Two more files give tables of the paper directly. `06_metrics/storage_decision_table.csv` (Table 3) puts storage and verdicts side by side, one row per setting. `06_metrics/group_confusion.csv` (Table 5) shows which sound group the clips of each group were assigned to.
+
 In these files, settings have short names: `sr32k`, `sr16k` and `sr8k` are the lower sample rates, `pcm8` is 8-bit, and `mp3_64` or `opus_128` are the codecs at that bit rate. `pcm8_bestgain` is 8-bit at best-case gain, a supplementary test. `lp12k` is audio low-pass filtered at 12 kHz for the shortcut test. `code/suarahutan/config.py` defines them all.
 
 ## Compressed prediction files
